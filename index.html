@@ -4,14 +4,20 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
-  <title>Vasileios Kalaitzidis — Astrophysics &amp; Cosmology</title>
-  <meta name="description" content="Vasileios Kalaitzidis — Visiting Research Student at APC Paris and TDLI Shanghai. γ-ray astronomy, cosmology, protostellar systems." />
+  <title>Vasileios Kalaitzidis — Astrochemistry, Astrophysics &amp; Cosmology</title>
+  <meta name="description" content="Vasileios Kalaitzidis — PhD candidate at Leiden Observatory studying salts in protostellar environments with JWST. Research in astrochemistry, γ-ray astrophysics and cosmology." />
 
-  <link rel="canonical" href="https://vasileioskalaitzidis.github.io/" />
-  <link rel="alternate" hreflang="en" href="https://vasileioskalaitzidis.github.io/" />
-  <link rel="alternate" hreflang="el" href="https://vasileioskalaitzidis.github.io/el/" />
-  <link rel="alternate" hreflang="zh" href="https://vasileioskalaitzidis.github.io/zh/" />
-  <link rel="alternate" hreflang="x-default" href="https://vasileioskalaitzidis.github.io/" />
+  <link rel="canonical" href="https://www.vasileioskalaitzidis.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.vasileioskalaitzidis.com/" />
+  <link rel="alternate" hreflang="el" href="https://www.vasileioskalaitzidis.com/el/" />
+  <link rel="alternate" hreflang="zh" href="https://www.vasileioskalaitzidis.com/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.vasileioskalaitzidis.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Vasileios Kalaitzidis" />
+  <meta property="og:description" content="PhD candidate at Leiden Observatory. Astrochemistry, γ-ray astrophysics and cosmology." />
+  <meta property="og:url" content="https://www.vasileioskalaitzidis.com/" />
+  <meta property="og:image" content="https://www.vasileioskalaitzidis.com/assets/img/website.top.png" />
 
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -22,621 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-
-  <style>
-    :root{
-      --f-display: "Fraunces", ui-serif, Georgia, "Times New Roman", serif;
-      --f-body:    "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
-      --f-mono:    "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-
-      --bg:        #0a0a0d;
-      --bg-2:      #101015;
-      --surface:   #15161c;
-      --line:      rgba(236, 231, 217, .08);
-      --line-2:    rgba(236, 231, 217, .18);
-      --text:      #ece7d9;
-      --text-2:    #a39f94;
-      --muted:     #6b6860;
-      --accent:    #d9b269;
-      --accent-br: #f0c57b;
-
-      --max: 1180px;
-      --pad: 32px;
-      --ease:     cubic-bezier(.2, .7, .2, 1);
-      --ease-out: cubic-bezier(.16, 1, .3, 1);
-    }
-
-    *{ box-sizing: border-box; }
-    html{ scroll-behavior: smooth; }
-    body{
-      margin: 0;
-      font-family: var(--f-body);
-      font-size: 16.5px;
-      line-height: 1.65;
-      color: var(--text);
-      background: var(--bg);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-    ::selection{ background: var(--accent); color: #0a0a0d; }
-    a{ color: inherit; text-decoration: none; }
-
-    .wrap{ max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
-
-    /* ---------- Scroll progress ---------- */
-    .progress{
-      position: fixed; top: 0; left: 0;
-      height: 2px; width: 0%;
-      background: var(--accent);
-      z-index: 100;
-      transition: width .1s linear;
-      box-shadow: 0 0 10px rgba(217, 178, 105, .5);
-    }
-
-    /* ---------- Navigation ---------- */
-    .nav{
-      position: fixed; top: 0; left: 0; right: 0;
-      z-index: 50;
-      padding: 22px 0;
-      background: rgba(10, 10, 13, .55);
-      backdrop-filter: blur(16px) saturate(140%);
-      -webkit-backdrop-filter: blur(16px) saturate(140%);
-      border-bottom: 1px solid transparent;
-      transition: padding .35s var(--ease), background .35s var(--ease), border-color .35s var(--ease);
-    }
-    .nav.scrolled{
-      padding: 14px 0;
-      background: rgba(10, 10, 13, .82);
-      border-bottom-color: var(--line);
-    }
-    .nav-inner{
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 20px; flex-wrap: wrap;
-    }
-    .brand{
-      font-family: var(--f-display);
-      font-weight: 500;
-      font-size: 19px;
-      letter-spacing: .01em;
-      display: inline-flex; align-items: center; gap: .65em;
-    }
-    .brand-icon{
-      width: 30px; height: 30px;
-      object-fit: contain;
-      border-radius: 4px;
-      display: block;
-      flex: 0 0 auto;
-    }
-    .brand .mono{
-      font-family: var(--f-mono);
-      font-weight: 400;
-      font-size: 10.5px;
-      letter-spacing: .25em;
-      text-transform: uppercase;
-      color: var(--text-2);
-    }
-    .links{ display: flex; align-items: center; gap: 28px; }
-    .links a{
-      font-family: var(--f-mono);
-      font-size: 11.5px;
-      letter-spacing: .22em;
-      text-transform: uppercase;
-      color: var(--text-2);
-      padding: 6px 0;
-      position: relative;
-      transition: color .3s var(--ease);
-    }
-    .links a .n{ color: var(--accent); margin-right: .6em; opacity: .9; }
-    .links a::after{
-      content: "";
-      position: absolute; left: 0; right: 0; bottom: 0;
-      height: 1px; background: var(--accent);
-      transform: scaleX(0); transform-origin: left;
-      transition: transform .5s var(--ease-out);
-    }
-    .links a:hover{ color: var(--text); }
-    .links a:hover::after{ transform: scaleX(1); }
-
-    .menu-btn{
-      display: none;
-      background: transparent;
-      border: 1px solid var(--line-2);
-      color: var(--text);
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
-      padding: 8px 12px; border-radius: 2px; cursor: pointer;
-    }
-
-    .lang-select{
-      appearance: none; -webkit-appearance: none;
-      background: transparent;
-      border: 1px solid var(--line-2);
-      color: var(--text-2);
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
-      padding: 8px 28px 8px 10px;
-      border-radius: 2px; cursor: pointer;
-      background-image:
-        linear-gradient(45deg, transparent 50%, var(--text-2) 50%),
-        linear-gradient(135deg, var(--text-2) 50%, transparent 50%);
-      background-position: calc(100% - 14px) 52%, calc(100% - 9px) 52%;
-      background-size: 5px 5px;
-      background-repeat: no-repeat;
-      transition: border-color .25s var(--ease), color .25s var(--ease);
-    }
-    .lang-select:hover{ color: var(--text); border-color: var(--text-2); }
-    .lang-select option{ background: var(--bg-2); color: var(--text); }
-
-    /* ---------- Hero ---------- */
-    .hero{
-      position: relative;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      padding: 120px 0 40px;
-      overflow: hidden;
-    }
-    .hero-bg{
-      position: absolute; inset: -4%;
-      background-image: url("/assets/img/website.top.png");
-      background-size: cover;
-      background-position: center;
-      will-change: transform;
-      transform: translate3d(0, 0, 0) scale(1.04);
-    }
-    .hero-veil{
-      position: absolute; inset: 0;
-      background:
-        radial-gradient(ellipse 80% 60% at 50% 50%, rgba(10,10,13,.55) 0%, rgba(10,10,13,.88) 70%, rgba(10,10,13,.96) 100%),
-        linear-gradient(180deg, rgba(10,10,13,.35) 0%, transparent 20%, transparent 80%, var(--bg) 100%);
-    }
-    .hero-grain{
-      position: absolute; inset: 0;
-      opacity: .35; mix-blend-mode: overlay; pointer-events: none;
-      background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='200' height='200' filter='url(%23n)' opacity='.55'/></svg>");
-    }
-
-    .hero-inner{
-      position: relative; text-align: center;
-      max-width: 1000px; padding: 0 20px;
-      margin: 0 auto;
-      flex: 1 1 auto;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      width: 100%;
-    }
-    .eyebrow{
-      display: inline-flex; align-items: center; gap: 12px;
-      font-family: var(--f-mono);
-      font-size: 11px;
-      letter-spacing: .38em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 44px;
-    }
-    .eyebrow .dot{
-      width: 5px; height: 5px; border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 12px var(--accent);
-    }
-    .hero-name{
-      font-family: var(--f-display);
-      font-weight: 400;
-      font-size: clamp(58px, 11vw, 148px);
-      line-height: .92;
-      letter-spacing: -.03em;
-      margin: 0;
-      color: #f4efe1;
-      font-variation-settings: "opsz" 144, "SOFT" 100;
-    }
-    .hero-name .given{ display: block; }
-    .hero-name .family{
-      display: block;
-      font-style: italic;
-      font-variation-settings: "opsz" 144, "SOFT" 80;
-      color: #fff;
-    }
-    .rule{
-      width: 72px; height: 1px;
-      background: var(--accent);
-      margin: 44px auto;
-      transform-origin: center;
-    }
-    .role{
-      font-family: var(--f-mono);
-      font-size: 12px;
-      letter-spacing: .28em;
-      text-transform: uppercase;
-      color: var(--text-2);
-      margin: 0;
-    }
-    .role .sep{ color: var(--muted); margin: 0 .6em; }
-
-    .hero-cta{
-      display: flex; justify-content: center; gap: 28px; flex-wrap: wrap;
-      margin-top: 44px;
-      font-family: var(--f-mono);
-      font-size: 11.5px;
-      letter-spacing: .22em;
-      text-transform: uppercase;
-    }
-    .hero-cta a{
-      position: relative;
-      color: var(--text);
-      padding-bottom: 4px;
-    }
-    .hero-cta a::after{
-      content: "";
-      position: absolute; left: 0; right: 0; bottom: 0;
-      height: 1px; background: var(--accent);
-      transform: scaleX(.4); transform-origin: left;
-      transition: transform .5s var(--ease-out);
-    }
-    .hero-cta a:hover::after{ transform: scaleX(1); }
-
-    .hero-scroll{
-      position: relative;
-      margin: 60px auto 0;
-      font-family: var(--f-mono);
-      font-size: 10px; letter-spacing: .3em; text-transform: uppercase;
-      color: var(--text-2);
-      display: flex; flex-direction: column; align-items: center; gap: 10px;
-      flex: 0 0 auto;
-    }
-    .hero-scroll .tick{
-      width: 1px; height: 40px;
-      background: linear-gradient(to bottom, var(--accent), transparent);
-      animation: tick 2.4s infinite var(--ease-out);
-      transform-origin: top;
-    }
-    @keyframes tick{
-      0%   { transform: scaleY(0); opacity: 0; transform-origin: top; }
-      35%  { transform: scaleY(1); opacity: 1; transform-origin: top; }
-      70%  { transform: scaleY(1); opacity: 1; transform-origin: bottom; }
-      100% { transform: scaleY(0); opacity: 0; transform-origin: bottom; }
-    }
-
-    /* ---------- Sections ---------- */
-    main{ position: relative; }
-    section{ padding: 120px 0; position: relative; }
-    section:first-of-type{ padding-top: 100px; }
-
-    .sec-head{ text-align: center; margin-bottom: 80px; }
-    .sec-num{
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .32em; text-transform: uppercase;
-      color: var(--accent); margin: 0 0 18px;
-    }
-    .sec-title{
-      font-family: var(--f-display);
-      font-weight: 400; font-style: italic;
-      font-size: clamp(42px, 6.5vw, 76px);
-      line-height: 1; letter-spacing: -.025em;
-      margin: 0; color: #f4efe1;
-      font-variation-settings: "opsz" 120, "SOFT" 50;
-    }
-    .sec-sub{
-      font-family: var(--f-mono);
-      font-size: 11.5px; letter-spacing: .22em; text-transform: uppercase;
-      color: var(--muted); margin: 18px 0 0;
-    }
-
-    /* ---------- About ---------- */
-    .about-grid{
-      display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      gap: 72px;
-      align-items: start;
-    }
-    .about-text p{ margin: 0 0 18px; color: var(--text); }
-    .about-text p:first-child::first-letter{
-      font-family: var(--f-display);
-      font-weight: 400; font-style: italic;
-      font-size: 4.6em; line-height: .9;
-      float: left;
-      padding: .05em .12em 0 0;
-      color: var(--accent);
-      font-variation-settings: "opsz" 144, "SOFT" 80;
-    }
-    .about-text a{
-      color: var(--text);
-      border-bottom: 1px solid var(--line-2);
-      transition: color .25s var(--ease), border-color .25s var(--ease);
-    }
-    .about-text a:hover{ color: var(--accent); border-color: var(--accent); }
-
-    .tags{
-      display: flex; flex-wrap: wrap; gap: 8px;
-      margin-top: 28px;
-    }
-    .tag{
-      font-family: var(--f-mono);
-      font-size: 10.5px; letter-spacing: .15em; text-transform: uppercase;
-      color: var(--text-2);
-      padding: 6px 12px;
-      border: 1px solid var(--line-2);
-      border-radius: 2px;
-    }
-
-    figure{ margin: 0; }
-    figure img{
-      display: block; width: 100%; height: auto;
-      border-radius: 3px;
-      background: var(--surface);
-    }
-    figcaption{
-      font-family: var(--f-mono);
-      font-size: 10.5px; letter-spacing: .18em; text-transform: uppercase;
-      color: var(--muted);
-      margin-top: 14px;
-      padding-left: 14px;
-      border-left: 1px solid var(--accent);
-      line-height: 1.7;
-    }
-
-    /* ---------- Research / projects ---------- */
-    .lead{
-      max-width: 760px;
-      margin: 0 auto 90px;
-      font-family: var(--f-display);
-      font-weight: 300;
-      font-size: 22px; line-height: 1.55; letter-spacing: -.005em;
-      color: var(--text-2);
-      text-align: center;
-      font-variation-settings: "opsz" 36, "SOFT" 50;
-    }
-
-    .project{
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 72px;
-      align-items: center;
-      padding: 80px 0;
-      border-top: 1px solid var(--line);
-    }
-    .project:last-of-type{ border-bottom: 1px solid var(--line); }
-    .project.flip .project-body{ order: 2; }
-    .project.flip figure{ order: 1; }
-
-    .project-num{
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .3em; text-transform: uppercase;
-      color: var(--accent); margin: 0 0 18px;
-    }
-    .project h3{
-      font-family: var(--f-display);
-      font-weight: 400;
-      font-size: clamp(26px, 2.6vw, 34px);
-      line-height: 1.15; letter-spacing: -.015em;
-      margin: 0 0 14px; color: #f4efe1;
-      font-variation-settings: "opsz" 72, "SOFT" 40;
-    }
-    .project-meta{
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .16em; text-transform: uppercase;
-      color: var(--muted); margin: 0 0 22px;
-    }
-    .project p{ margin: 0 0 16px; }
-    .project a{
-      color: var(--accent);
-      border-bottom: 1px solid transparent;
-      transition: border-color .25s var(--ease);
-    }
-    .project a:hover{ border-color: var(--accent); }
-    .project .project-extra{
-      display: inline-block; margin-top: 8px;
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
-    }
-    .project .project-extra::after{ content: " →"; }
-    .project figure{ transition: transform .6s var(--ease-out); }
-    .project figure:hover{ transform: translateY(-4px); }
-
-    /* ---------- Publications ---------- */
-    .pubs{
-      list-style: none; padding: 0;
-      margin: 0 auto; max-width: 920px;
-    }
-    .pubs li{
-      display: grid;
-      grid-template-columns: 64px 1fr auto;
-      gap: 28px;
-      padding: 36px 4px;
-      border-top: 1px solid var(--line);
-      transition: background .4s var(--ease), padding-left .4s var(--ease), box-shadow .4s var(--ease);
-      align-items: baseline;
-    }
-    .pubs li:last-child{ border-bottom: 1px solid var(--line); }
-    .pubs li:hover{ background: rgba(217, 178, 105, .035); }
-    .pub-num{
-      font-family: var(--f-display);
-      font-style: italic; font-weight: 400;
-      font-size: 28px; line-height: 1;
-      color: var(--accent);
-      font-variation-settings: "opsz" 72, "SOFT" 100;
-    }
-    .pub-body h4{
-      font-family: var(--f-display);
-      font-weight: 400;
-      font-size: 22px; line-height: 1.3; letter-spacing: -.01em;
-      margin: 0 0 10px; color: #f4efe1;
-    }
-    .pub-body h4 a{
-      background-image: linear-gradient(var(--accent), var(--accent));
-      background-repeat: no-repeat;
-      background-size: 0 1px;
-      background-position: 0 100%;
-      transition: background-size .5s var(--ease-out), color .3s var(--ease);
-    }
-    .pub-body h4 a:hover{
-      background-size: 100% 1px;
-      color: var(--accent);
-    }
-    .pub-meta{
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .15em; text-transform: uppercase;
-      color: var(--muted); margin: 0;
-    }
-    .pub-year{
-      font-family: var(--f-display);
-      font-style: italic; font-size: 15px;
-      color: var(--text-2); white-space: nowrap;
-    }
-    .pubs li.is-highlighted{
-      background: rgba(217, 178, 105, .08);
-      box-shadow: inset 3px 0 0 var(--accent);
-      padding-left: 14px;
-    }
-
-    .pub-external{
-      display: flex; justify-content: center; gap: 28px;
-      margin-top: 56px;
-      font-family: var(--f-mono);
-      font-size: 11.5px; letter-spacing: .22em; text-transform: uppercase;
-      color: var(--text-2);
-      flex-wrap: wrap;
-    }
-    .pub-external a{
-      color: var(--text);
-      padding-bottom: 4px;
-      border-bottom: 1px solid var(--line-2);
-      transition: color .25s var(--ease), border-color .25s var(--ease);
-    }
-    .pub-external a:hover{ color: var(--accent); border-color: var(--accent); }
-
-    /* ---------- Contact ---------- */
-    .contact-grid{
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      max-width: 880px; margin: 0 auto;
-    }
-    .contact-card{
-      padding: 36px;
-      border: 1px solid var(--line);
-      border-radius: 3px;
-      background: linear-gradient(180deg, rgba(236,231,217,.015), transparent);
-      transition: border-color .35s var(--ease), transform .35s var(--ease), background .35s var(--ease);
-    }
-    .contact-card:hover{
-      border-color: var(--line-2);
-      transform: translateY(-3px);
-      background: linear-gradient(180deg, rgba(217,178,105,.04), transparent);
-    }
-    .contact-label{
-      font-family: var(--f-mono);
-      font-size: 10.5px; letter-spacing: .3em; text-transform: uppercase;
-      color: var(--accent); margin: 0 0 16px;
-    }
-    .contact-card p, .contact-card address{
-      font-style: normal;
-      font-family: var(--f-display);
-      font-size: 18px; line-height: 1.5; letter-spacing: -.005em;
-      color: var(--text); margin: 0;
-      font-variation-settings: "opsz" 24, "SOFT" 30;
-    }
-    .contact-card a{
-      color: var(--text);
-      border-bottom: 1px solid var(--line-2);
-      transition: color .25s var(--ease), border-color .25s var(--ease);
-    }
-    .contact-card a:hover{ color: var(--accent); border-color: var(--accent); }
-
-    /* ---------- Footer ---------- */
-    footer{
-      padding: 60px 0 40px;
-      border-top: 1px solid var(--line);
-      margin-top: 80px;
-    }
-    .foot{
-      display: flex; justify-content: space-between; align-items: center;
-      flex-wrap: wrap; gap: 16px;
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    /* ---------- Scroll reveal ---------- */
-    .reveal{
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity .9s var(--ease-out), transform .9s var(--ease-out);
-      will-change: opacity, transform;
-    }
-    .reveal.is-visible{ opacity: 1; transform: none; }
-
-    /* ---------- Hero entrance stagger ---------- */
-    .hero .eyebrow, .hero-name .given, .hero-name .family,
-    .hero .role, .hero-cta a, .hero-scroll{
-      animation: rise 1.1s var(--ease-out) both;
-    }
-    .hero .eyebrow        { animation-delay: .05s; }
-    .hero-name .given     { animation-delay: .18s; }
-    .hero-name .family    { animation-delay: .32s; }
-    .hero .rule{
-      animation: grow 1s var(--ease-out) .55s both;
-    }
-    .hero .role           { animation-delay: .82s; }
-    .hero-cta a:nth-child(1){ animation-delay: 1.00s; }
-    .hero-cta a:nth-child(2){ animation-delay: 1.08s; }
-    .hero-cta a:nth-child(3){ animation-delay: 1.16s; }
-    .hero-scroll          { animation-delay: 1.35s; }
-
-    @keyframes rise{
-      from{ opacity: 0; transform: translateY(22px); }
-      to  { opacity: 1; transform: none; }
-    }
-    @keyframes grow{
-      from{ opacity: 0; transform: scaleX(0); }
-      to  { opacity: 1; transform: scaleX(1); }
-    }
-
-    /* ---------- Reduced motion ---------- */
-    @media (prefers-reduced-motion: reduce){
-      *, *::before, *::after{
-        animation-duration: .001ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .001ms !important;
-        scroll-behavior: auto !important;
-      }
-      .reveal{ opacity: 1; transform: none; }
-      .hero-scroll .tick{ animation: none; opacity: .4; }
-    }
-
-    /* ---------- Responsive ---------- */
-    @media (max-width: 900px){
-      :root{ --pad: 22px; }
-      .nav{ padding: 14px 0; }
-      .links{ display: none; }
-      .links.open{
-        display: flex; flex-direction: column; align-items: stretch;
-        gap: 0; width: 100%;
-        padding: 14px 0 4px;
-      }
-      .links.open a{ padding: 12px 0; border-bottom: 1px solid var(--line); }
-      .menu-btn{ display: inline-block; }
-
-      section{ padding: 80px 0; }
-      .sec-head{ margin-bottom: 56px; }
-      .about-grid{ grid-template-columns: 1fr; gap: 40px; }
-      .about-text p:first-child::first-letter{ font-size: 3.6em; }
-      .project{ grid-template-columns: 1fr; gap: 32px; padding: 56px 0; }
-      .project.flip .project-body{ order: 1; }
-      .project.flip figure{ order: 2; }
-      .lead{ font-size: 18px; margin-bottom: 64px; }
-
-      .pubs li{ grid-template-columns: 40px 1fr; row-gap: 8px; padding: 28px 4px; }
-      .pub-year{ grid-column: 2; margin-top: 6px; }
-
-      .contact-grid{ grid-template-columns: 1fr; gap: 20px; }
-      .contact-card{ padding: 26px; }
-      .hero-cta{ gap: 18px; }
-      .hero{ min-height: 92vh; padding: 100px 20px 30px; }
-      .hero-scroll{ margin-top: 40px; }
-    }
-  </style>
+  <link rel="stylesheet" href="/assets/css/site.css" />
 </head>
 
 <body>
@@ -657,13 +49,14 @@
         <a href="#research"><span class="n">02</span>Research</a>
         <a href="#publications"><span class="n">03</span>Publications</a>
         <a href="#contact"><span class="n">04</span>Contact</a>
+        <a href="/photography/"><span class="n">05</span>Photography</a>
       </div>
 
-      <select class="lang-select" id="langSelect" aria-label="Select language">
-        <option value="/">EN</option>
-        <option value="/el/">EL</option>
-        <option value="/zh/">ZH</option>
-      </select>
+      <div class="lang-switch" role="navigation" aria-label="Language">
+        <a href="/" hreflang="en" lang="en" aria-current="true">EN</a>
+        <a href="/el/" hreflang="el" lang="el">EL</a>
+        <a href="/zh/" hreflang="zh" lang="zh">ZH</a>
+      </div>
     </div>
   </nav>
 
@@ -671,12 +64,13 @@
   <header class="hero" id="top">
     <div class="hero-bg" id="heroBg"></div>
     <div class="hero-veil"></div>
+    <canvas class="hero-stars" id="heroStars" aria-hidden="true"></canvas>
     <div class="hero-grain"></div>
 
     <div class="hero-inner">
       <p class="eyebrow">
         <span class="dot"></span>
-        Portfolio · 2026
+        Now · JWST &amp; interstellar salts
       </p>
 
       <h1 class="hero-name">
@@ -687,17 +81,15 @@
       <div class="rule"></div>
 
       <p class="role">
-        Visiting Researcher
+        PhD Candidate
         <span class="sep">·</span>
-        APC Paris
-        <span class="sep">/</span>
-        TDLI Shanghai
+        Leiden Observatory
       </p>
 
       <div class="hero-cta">
+        <a class="primary" href="/assets/US_cv.pdf">Curriculum Vitae</a>
+        <a href="mailto:kalaitzidis@strw.leidenuniv.nl">Email</a>
         <a href="https://www.linkedin.com/in/vasileios-kalaitzidis">LinkedIn</a>
-        <a href="mailto:vasileioskalaitzidis02@gmail.com">Email</a>
-        <a href="assets/US_cv.pdf">Curriculum Vitae</a>
       </div>
     </div>
 
@@ -720,20 +112,48 @@
         <div class="about-grid reveal">
           <div class="about-text">
             <p>
-              My name is Vasileios Kalaitzidis and I am from Athens, Greece. I am currently a Visiting Research Student at the AstroParticle and Cosmology Laboratory (APC, Paris) and the Tsung-Dao Lee Institute, Shanghai Jiao Tong University (TDLI, SJTU), working on ultra-high-energy γ-ray astrophysics with the Large High Altitude Air Shower Observatory (LHAASO) under the mentorship of Dr. Gwenael Giacinti and Dr. Hao Zhou.
+              My name is Vasileios Kalaitzidis and I am from Athens, Greece. Since September 2026 I have been a PhD candidate at Leiden Observatory, Leiden University, supervised by Prof. Ewine van Dishoeck and Dr. Melissa McClure, and a member of the <a href="https://phys.au.dk/intercat/people-at-intercat/vasileios-kalaitzidis">Center for Interstellar Catalysis (InterCat)</a>. My PhD uses JWST observations and new laboratory spectra to follow salts in protostellar environments, from molecular clouds to protoplanetary disks.
             </p>
             <p>
-              I graduated from the University of St Andrews in 2025 with a Master's in Theoretical Physics (MPhys, First-Class Honours), with a thesis supervised by Dr. Martin Dominik. I spent a semester at Purdue University in 2024 as an exchange student, was a Gruber-funded Research Student at the European Southern Observatory working with Dr. Pooneh Nazari, and have carried out Royal Astronomical Society–funded research supervised by Dr. Indranil Banik.
+              Before Leiden, I was a Visiting Research Student at the AstroParticle and Cosmology Laboratory (APC, Paris) and the Tsung-Dao Lee Institute, Shanghai Jiao Tong University (TDLI), working on ultra-high-energy γ-ray astrophysics with LHAASO under Dr. Gwenael Giacinti and Dr. Hao Zhou. I graduated from the University of St Andrews in 2025 with a Master's in Theoretical Physics (MPhys, First-Class Honours).
             </p>
-            <p>My broader interests span γ-ray astronomy, protostellar systems, and cosmology.</p>
+            <p>My broader interests span astrochemistry, γ-ray astronomy and cosmology. Pick a topic to filter my research:</p>
 
             <div class="tags">
-              <span class="tag">Gamma-ray astronomy</span>
-              <span class="tag">Cosmology</span>
-              <span class="tag">Protostellar systems</span>
-              <span class="tag">Microlensing</span>
-              <span class="tag">Machine learning</span>
+              <button type="button" class="tag" data-topic="astrochem">Astrochemistry</button>
+              <button type="button" class="tag" data-topic="gamma">Gamma-ray astronomy</button>
+              <button type="button" class="tag" data-topic="cosmo">Cosmology</button>
+              <button type="button" class="tag" data-topic="lensing">Microlensing</button>
+              <button type="button" class="tag" data-topic="ml">Machine learning</button>
             </div>
+
+            <ol class="timeline" aria-label="Career">
+              <li class="now">
+                <span class="when">Sep 2026 – present</span>
+                <span class="what">PhD Candidate</span>
+                <span class="where">Leiden Observatory, Leiden University · InterCat</span>
+              </li>
+              <li>
+                <span class="when">2026</span>
+                <span class="what">Visiting Research Student</span>
+                <span class="where">APC Paris &amp; TDLI, Shanghai Jiao Tong University</span>
+              </li>
+              <li>
+                <span class="when">Summer 2025</span>
+                <span class="what">Gruber Research Student</span>
+                <span class="where">European Southern Observatory</span>
+              </li>
+              <li>
+                <span class="when">2025</span>
+                <span class="what">MPhys Theoretical Physics, First-Class Honours</span>
+                <span class="where">University of St Andrews</span>
+              </li>
+              <li>
+                <span class="when">2024</span>
+                <span class="what">Exchange semester · RAS summer studentship</span>
+                <span class="where">Purdue University · University of St Andrews</span>
+              </li>
+            </ol>
           </div>
 
           <figure>
@@ -750,99 +170,152 @@
         <header class="sec-head reveal">
           <p class="sec-num">§ 02</p>
           <h2 class="sec-title">Research</h2>
-          <p class="sec-sub">Selected projects &amp; ongoing work</p>
+          <p class="sec-sub">Current &amp; past projects</p>
         </header>
 
-        <p class="lead reveal">
-          My research spans protostellar chemistry, the Hubble tension, the ultra-high-energy diffuse γ-ray excess, and stellar-atmosphere recovery from gravitational microlensing events — bridging numerical modelling, observation, and machine learning.
-        </p>
 
-        <article class="project reveal">
+        <p class="lead reveal">
+          My research covers interstellar salts and protostellar chemistry, the Hubble tension, the ultra-high-energy diffuse γ-ray excess, and stellar atmospheres recovered from gravitational microlensing. The methods range from JWST spectroscopy and laboratory data to numerical modelling and machine learning.
+        </p>
+        <div class="filters reveal" id="filters" role="group" aria-label="Filter projects by topic">
+          <button type="button" class="tag" data-topic="all" aria-pressed="true">All</button>
+          <button type="button" class="tag" data-topic="astrochem" aria-pressed="false">Astrochemistry</button>
+          <button type="button" class="tag" data-topic="gamma" aria-pressed="false">Gamma rays</button>
+          <button type="button" class="tag" data-topic="cosmo" aria-pressed="false">Cosmology</button>
+          <button type="button" class="tag" data-topic="lensing" aria-pressed="false">Microlensing</button>
+          <button type="button" class="tag" data-topic="ml" aria-pressed="false">Machine learning</button>
+        </div>
+
+        <article class="project reveal" data-topics="astrochem">
           <div class="project-body">
-            <p class="project-num">Project 01</p>
+            <p class="project-num">Project 01 <span class="now-pill">Now</span></p>
+            <h3>Salts in Protostellar Environments</h3>
+            <p class="project-meta">Leiden Observatory · PhD · Sep 2026– · w/ Prof. Ewine van Dishoeck &amp; Dr. Melissa McClure</p>
+            <p>
+              My PhD focuses on salts in protostellar environments. Using JWST observations, I trace how they evolve from molecular clouds, through protostellar envelopes, to protoplanetary disks.
+            </p>
+            <p>
+              I combine new laboratory measurements of semi-refractory salts with empirical spectral analysis of JWST data. My supervisors lead several JWST programmes, and the work is part of the Center for Interstellar Catalysis (InterCat).
+            </p>
+          </div>
+          <figure>
+            <div class="diagram" role="img" aria-label="Diagram: salts traced from molecular cloud to protostar to protoplanetary disk, with JWST spectra and laboratory data">
+              <svg viewBox="0 0 420 190" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f0c57b" stop-opacity=".55"/><stop offset="1" stop-color="#f0c57b" stop-opacity="0"/></radialGradient>
+                  <radialGradient id="g2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff4da"/><stop offset=".35" stop-color="#f0c57b"/><stop offset="1" stop-color="#f0c57b" stop-opacity="0"/></radialGradient>
+                  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#a39f94"/></marker>
+                </defs>
+                <g class="stage"><title>Molecular cloud</title>
+                  <ellipse cx="62" cy="80" rx="48" ry="36" fill="url(#g1)"/>
+                  <circle cx="48" cy="72" r="2" fill="#ece7d9"/><circle cx="70" cy="90" r="1.6" fill="#ece7d9"/><circle cx="78" cy="68" r="1.3" fill="#ece7d9"/><circle cx="56" cy="94" r="1.2" fill="#d9b269"/>
+                  <text x="62" y="140" text-anchor="middle">Cloud</text></g>
+                <line x1="118" y1="80" x2="152" y2="80" stroke="#a39f94" stroke-width="1" marker-end="url(#arr)"/>
+                <g class="stage"><title>Protostar and envelope</title>
+                  <circle cx="210" cy="80" r="38" fill="url(#g1)"/>
+                  <circle cx="210" cy="80" r="12" fill="url(#g2)"/>
+                  <path d="M210 80 L198 30 L222 30 z M210 80 L198 130 L222 130 z" fill="#ece7d9" opacity=".12"/>
+                  <text x="210" y="140" text-anchor="middle">Protostar</text></g>
+                <line x1="262" y1="80" x2="296" y2="80" stroke="#a39f94" stroke-width="1" marker-end="url(#arr)"/>
+                <g class="stage"><title>Protoplanetary disk</title>
+                  <ellipse cx="356" cy="80" rx="54" ry="13" fill="none" stroke="#d9b269" stroke-width="1.2" opacity=".8"/>
+                  <ellipse cx="356" cy="80" rx="38" ry="8" fill="none" stroke="#d9b269" stroke-width="1" opacity=".5"/>
+                  <circle cx="356" cy="80" r="7" fill="url(#g2)"/>
+                  <text x="356" y="140" text-anchor="middle">Disk</text></g>
+                <line x1="40" y1="166" x2="380" y2="166" stroke="#d9b269" stroke-width="1" opacity=".5"/>
+                <text x="210" y="184" text-anchor="middle" style="fill:#d9b269">JWST spectra + lab data</text>
+              </svg>
+            </div>
+            <figcaption>Fig. 1 — Following salts from clouds to planet-forming disks</figcaption>
+          </figure>
+        </article>
+
+        <article class="project flip reveal" data-topics="gamma">
+          <div class="project-body">
+            <p class="project-num">Project 02</p>
+            <h3>The Ultra-High-Energy Diffuse γ-ray Excess</h3>
+            <p class="project-meta">TDLI &amp; APC · 2026 · w/ Dr. Gwenael Giacinti &amp; Dr. Hao Zhou</p>
+            <p>
+              At TDLI (SJTU) in Shanghai I investigated what fraction of the ultra-high-energy diffuse γ-ray excess observed in the Galactic plane by LHAASO can be attributed to unresolved sources: pulsars, supernova remnants and γ-ray binaries.
+            </p>
+            <p>
+              I modelled their populations and Galactic distributions alongside the relevant propagation effects, then matched the results to LHAASO's instrument response and masking, producing HEALPix sky maps for direct simulation-to-data comparison.
+            </p>
+          </div>
+          <figure>
+            <img src="/assets/img/10052_2021_9414_Fig1_HTML.jpg" alt="Diffuse gamma-ray sky map" loading="lazy" />
+            <figcaption>Fig. 2 — Diffuse γ-ray sky structure, after LHAASO-equivalent masking</figcaption>
+          </figure>
+        </article>
+
+        <article class="project reveal" data-topics="astrochem">
+          <div class="project-body">
+            <p class="project-num">Project 03</p>
             <h3>Chemistry of Protostellar Systems</h3>
             <p class="project-meta">ESO · Summer 2025 · w/ Dr. Pooneh Nazari</p>
             <p>
-              At the European Southern Observatory with Dr. Pooneh Nazari, we investigate recent mismatches between gas- and ice-phase abundance ratios reported by the JOYS survey. Through radiative-transfer modelling we test whether variations in physical structure alone can reproduce the observed differences, or whether richer chemistry is required.
+              As a Gruber-funded research student at the European Southern Observatory, I worked with Dr. Pooneh Nazari on recent mismatches between gas- and ice-phase abundance ratios reported by the JOYS survey. Using radiative-transfer modelling, we tested whether differences in physical structure alone can reproduce the observations, or whether richer chemistry is needed.
             </p>
             <p>
-              We find that structural effects alone can drive order-of-magnitude shifts in the inferred column-density ratios — geometry and disk/envelope conditions strongly bias what is interpreted as chemical difference.
+              We found that structural effects alone can shift the inferred column-density ratios by an order of magnitude. Geometry and disk or envelope conditions strongly bias what gets interpreted as a chemical difference.
             </p>
           </div>
           <figure>
-            <img src="/assets/img/CD_fin_page-0001.jpg" alt="Column density plots" />
-            <figcaption>Fig. 1 — Column-density ratios under varying envelope geometry</figcaption>
+            <img src="/assets/img/CD_fin_page-0001.jpg" alt="Column density plots" loading="lazy" />
+            <figcaption>Fig. 3 — Column-density ratios under varying envelope geometry</figcaption>
           </figure>
         </article>
 
-        <article class="project flip reveal">
+        <article class="project flip reveal" data-topics="cosmo">
           <div class="project-body">
-            <p class="project-num">Project 02</p>
+            <p class="project-num">Project 04</p>
             <h3>The Local Void &amp; Late-Time Solutions to the Hubble Tension</h3>
             <p class="project-meta">RAS-funded · 2024–2025 · w/ Dr. Indranil Banik</p>
             <p>
-              In a <a href="#pub-void">study</a> with Indranil Banik — funded by a 2024 RAS summer student grant — we tested whether a large local underdensity (a "local void") can explain the baryon acoustic oscillation data. Void models fit a 20-year compilation of BAO measurements markedly better than a homogeneous Planck-based model, reducing the overall tension to roughly the 1σ level.
+              In a <a href="#pub-void">study</a> with Indranil Banik, funded by a 2024 RAS summer student grant, we tested whether a large local underdensity (a "local void") can explain baryon acoustic oscillation data. Void models fit a 20-year compilation of BAO measurements markedly better than a homogeneous Planck-based model, reducing the overall tension to roughly the 1σ level.
             </p>
             <p>
-              The work was featured as a <a href="https://ras.ac.uk/news-and-press/research-highlights/earth-inside-huge-void-sound-big-bang-hints-so">Royal Astronomical Society highlighted research article</a>. I have also co-authored analyses of modified gravity in symmetric teleparallel <em>f(Q)</em> gravity (<a href="#pub-fq">paper</a>) and contributed to the <a href="#pub-cosmoverse">CosmoVerse White Paper</a>.
+              The work was featured as a <a href="https://ras.ac.uk/news-and-press/research-highlights/earth-inside-huge-void-sound-big-bang-hints-so">Royal Astronomical Society research highlight</a>. I also co-authored a comparison of Hubble and BAO tension measures with possible solutions in <em>f(Q)</em> gravity (<a href="#pub-fq">paper</a>) and contributed to the <a href="#pub-cosmoverse">CosmoVerse White Paper</a>.
             </p>
           </div>
           <figure>
-            <img src="/assets/img/m_staf781fig4.jpeg" alt="Void model BAO fit" />
-            <figcaption>Fig. 2 — Void-model residuals against a 20-year BAO compilation</figcaption>
+            <img src="/assets/img/m_staf781fig4.jpeg" alt="Void model BAO fit" loading="lazy" />
+            <figcaption>Fig. 4 — Void-model residuals against a 20-year BAO compilation</figcaption>
           </figure>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-topics="lensing ml">
           <div class="project-body">
-            <p class="project-num">Project 03</p>
-            <h3>The Ultra-High-Energy Diffuse γ-ray Excess</h3>
-            <p class="project-meta">TDLI · 2026– · w/ Dr. Gwenael Giacinti &amp; Dr. Hao Zhou</p>
-            <p>
-              At TDLI (SJTU) in Shanghai I investigate what fraction of the ultra-high-energy diffuse γ-ray excess observed in the Galactic plane by LHAASO can be attributed to unresolved sources — pulsars, supernova remnants, and γ-ray binaries.
-            </p>
-            <p>
-              I model their populations and Galactic distributions alongside the propagation effects relevant for comparison to observations, then tune the results to the instrument response and masking used by LHAASO, producing HEALPix sky maps for direct simulation-to-data comparison.
-            </p>
-          </div>
-          <figure>
-            <img src="/assets/img/10052_2021_9414_Fig1_HTML.jpg" alt="Diffuse gamma-ray sky map" />
-            <figcaption>Fig. 3 — Diffuse γ-ray sky structure, after LHAASO-equivalent masking</figcaption>
-          </figure>
-        </article>
-
-        <article class="project flip reveal">
-          <div class="project-body">
-            <p class="project-num">Project 04</p>
+            <p class="project-num">Project 05</p>
             <h3>Stellar Atmospheres via Microlensing Caustic Crossings</h3>
             <p class="project-meta">University of St Andrews · 2024–2025 · w/ Dr. Martin Dominik</p>
             <p>
-              My Master's thesis focused on recovering non-parametric limb-darkening profiles from caustic crossings — never previously achieved for fold caustics. The method uses finite-element and product-integration techniques to invert the Fredholm integral connecting the underlying stellar brightness profile to the flux observed during a microlensing event.
+              My Master's thesis recovered non-parametric limb-darkening profiles from caustic crossings, which had never been done for fold caustics. The method uses finite-element and product-integration techniques to invert the Fredholm integral that links a star's brightness profile to the flux observed during a microlensing event.
             </p>
             <p>
-              I am now extending the work with machine-learning inversion techniques that significantly outperform the numerical baselines, with publication in preparation.
+              I am extending the work with machine-learning inversion techniques that significantly outperform the numerical baselines. A paper is in preparation.
             </p>
-            <a class="project-extra" href="assets/mastersposter1.pdf">Early-stage poster</a>
+            <a class="project-extra" href="/assets/mastersposter1.pdf">Early-stage poster</a>
           </div>
           <figure>
-            <img src="/assets/img/0_003recovery.jpg" alt="Limb darkening recovery" />
-            <figcaption>Fig. 4 — Recovered limb-darkening profile from fold-caustic crossing</figcaption>
+            <img src="/assets/img/0_003recovery.jpg" alt="Limb darkening recovery" loading="lazy" />
+            <figcaption>Fig. 5 — Recovered limb-darkening profile from a fold-caustic crossing</figcaption>
           </figure>
         </article>
 
-        <article class="project reveal">
+        <article class="project flip reveal" data-topics="ml">
           <div class="project-body">
-            <p class="project-num">Project 05</p>
+            <p class="project-num">Project 06</p>
             <h3>Signal / Noise Classification for XENONnT</h3>
             <p class="project-meta">Purdue University · Spring 2024 · w/ Dr. Husheng Guan</p>
             <p>
-              With my classmate Divij Agarwal and the Purdue XENONnT group, I built a machine-learning classifier to separate signal from background noise, training on data from a yttrium–beryllium neutron source emitting at 152 keV — a calibration proxy for WIMP nuclear recoils.
+              With my classmate Divij Agarwal and the Purdue XENONnT group, I built a machine-learning classifier to separate signal from background noise. It was trained on data from a yttrium–beryllium neutron source emitting at 152 keV, a calibration proxy for WIMP nuclear recoils.
             </p>
-            <a class="project-extra" href="assets/PurduePoster (1).pdf">Research conference poster</a>
+            <a class="project-extra" href="/assets/PurduePoster%20(1).pdf">Research conference poster</a>
           </div>
           <figure>
-            <img src="/assets/img/purduexenon.JPG" alt="Purdue XENONnT project" />
-            <figcaption>Fig. 5 — Purdue XENONnT calibration campaign</figcaption>
+            <img src="/assets/img/purduexenon.JPG" alt="Purdue XENONnT project" loading="lazy" />
+            <figcaption>Fig. 6 — Purdue XENONnT calibration campaign</figcaption>
           </figure>
         </article>
       </div>
@@ -854,24 +327,24 @@
         <header class="sec-head reveal">
           <p class="sec-num">§ 03</p>
           <h2 class="sec-title">Publications</h2>
-          <p class="sec-sub">Selected peer-reviewed &amp; preprint work</p>
+          <p class="sec-sub">Peer-reviewed work</p>
         </header>
 
         <ol class="pubs reveal">
-          <li id="pub-void" class="pub-item">
+          <li id="pub-fq" class="pub-item">
             <span class="pub-num">I.</span>
             <div class="pub-body">
-              <h4><a href="https://academic.oup.com/mnras/article/540/1/545/8129689">Testing the local void hypothesis using baryon acoustic oscillation measurements over the last 20 yr</a></h4>
-              <p class="pub-meta">Monthly Notices of the Royal Astronomical Society · Peer-reviewed</p>
+              <h3><a href="https://doi.org/10.3390/galaxies14020019">Comparing measures of the Hubble and BAO tensions in ΛCDM and possible solutions in <em>f(Q)</em> gravity</a></h3>
+              <p class="pub-meta">Galaxies · Peer-reviewed · <a href="https://arxiv.org/abs/2510.20964">arXiv:2510.20964</a></p>
             </div>
-            <span class="pub-year">2025</span>
+            <span class="pub-year">2026</span>
           </li>
 
-          <li id="pub-fq" class="pub-item">
+          <li id="pub-void" class="pub-item">
             <span class="pub-num">II.</span>
             <div class="pub-body">
-              <h4><a href="https://arxiv.org/abs/2510.20964">Background solutions to the Hubble tension in <em>f(Q)</em> gravity and consistency with BAO measurements</a></h4>
-              <p class="pub-meta">arXiv · Submitted</p>
+              <h3><a href="https://academic.oup.com/mnras/article/540/1/545/8129689">Testing the local void hypothesis using baryon acoustic oscillation measurements over the last 20 yr</a></h3>
+              <p class="pub-meta">Monthly Notices of the Royal Astronomical Society · Peer-reviewed</p>
             </div>
             <span class="pub-year">2025</span>
           </li>
@@ -879,7 +352,7 @@
           <li id="pub-cosmoverse" class="pub-item">
             <span class="pub-num">III.</span>
             <div class="pub-body">
-              <h4><a href="https://www.sciencedirect.com/science/article/pii/S221268642500158X?via%3Dihub">The CosmoVerse White Paper: Addressing observational tensions in cosmology with systematics and fundamental physics</a></h4>
+              <h3><a href="https://www.sciencedirect.com/science/article/pii/S221268642500158X?via%3Dihub">The CosmoVerse White Paper: Addressing observational tensions in cosmology with systematics and fundamental physics</a></h3>
               <p class="pub-meta">Physics of the Dark Universe · Peer-reviewed</p>
             </div>
             <span class="pub-year">2025</span>
@@ -904,14 +377,14 @@
 
         <div class="contact-grid reveal">
           <div class="contact-card">
-            <p class="contact-label">Address</p>
-            <address>No. 1 Lisuo Road<br />Pudong New Area<br />Shanghai 201210, China</address>
+            <p class="contact-label">Office</p>
+            <address>Leiden Observatory<br />Gorlaeus Building, Room BW.4.22<br />Einsteinweg 55, 2333 CC Leiden<br />The Netherlands</address>
           </div>
           <div class="contact-card">
             <p class="contact-label">Email</p>
             <p>
-              <a href="mailto:vasileioskalaitzidis02@gmail.com">vasileioskalaitzidis02@gmail.com</a><br />
-              <a href="mailto:vkalaitzidis@sjtu.edu.cn">vkalaitzidis@sjtu.edu.cn</a>
+              <a href="mailto:kalaitzidis@strw.leidenuniv.nl">kalaitzidis@strw.leidenuniv.nl</a><br />
+              <a href="mailto:vasileioskalaitzidis02@gmail.com">vasileioskalaitzidis02@gmail.com</a>
             </p>
           </div>
         </div>
@@ -921,93 +394,11 @@
     <footer>
       <div class="wrap foot">
         <span>© <span id="year"></span> Vasileios Kalaitzidis</span>
-        <span>Paris · Shanghai</span>
+        <span>Leiden · Athens</span>
       </div>
     </footer>
   </main>
 
-  <script>
-    /* Scroll progress + nav shade + hero parallax */
-    const progress = document.getElementById("progress");
-    const nav = document.getElementById("nav");
-    const heroBg = document.getElementById("heroBg");
-    let ticking = false;
-    function onScroll(){
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(() => {
-        const y = window.scrollY || 0;
-        const h = document.documentElement.scrollHeight - window.innerHeight;
-        progress.style.width = Math.min(100, (y / Math.max(1, h)) * 100) + "%";
-        nav.classList.toggle("scrolled", y > 20);
-        if (heroBg) heroBg.style.transform = `translate3d(0, ${y * 0.15}px, 0) scale(1.04)`;
-        ticking = false;
-      });
-    }
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-
-    /* Reveal on scroll */
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!prefersReduced && "IntersectionObserver" in window){
-      const io = new IntersectionObserver((entries) => {
-        for (const e of entries){
-          if (e.isIntersecting){
-            e.target.classList.add("is-visible");
-            io.unobserve(e.target);
-          }
-        }
-      }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-      document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-    } else {
-      document.querySelectorAll(".reveal").forEach(el => el.classList.add("is-visible"));
-    }
-
-    /* Publication hash highlight */
-    function highlightPublicationFromHash(){
-      document.querySelectorAll(".pub-item.is-highlighted")
-        .forEach(el => el.classList.remove("is-highlighted"));
-      const id = window.location.hash?.slice(1);
-      if (!id) return;
-      const target = document.getElementById(id);
-      if (!target) return;
-      target.classList.add("is-highlighted");
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-      window.clearTimeout(window.__pubT);
-      window.__pubT = window.setTimeout(() => target.classList.remove("is-highlighted"), 3500);
-    }
-    window.addEventListener("hashchange", highlightPublicationFromHash);
-    window.addEventListener("DOMContentLoaded", highlightPublicationFromHash);
-    document.addEventListener("click", (e) => {
-      const a = e.target.closest('a[href^="#"]');
-      if (!a) return;
-      if (a.getAttribute("href") === window.location.hash){
-        e.preventDefault();
-        highlightPublicationFromHash();
-      }
-    });
-
-    /* Mobile menu */
-    const menuBtn = document.getElementById("menuBtn");
-    const navLinks = document.getElementById("navLinks");
-    menuBtn?.addEventListener("click", () => {
-      const open = navLinks.classList.toggle("open");
-      menuBtn.setAttribute("aria-expanded", String(open));
-    });
-    navLinks?.addEventListener("click", (e) => {
-      if (e.target.tagName === "A") navLinks.classList.remove("open");
-    });
-
-    /* Language dropdown */
-    const langSelect = document.getElementById("langSelect");
-    (function(){
-      const path = window.location.pathname || "/";
-      langSelect.value = path.startsWith("/el/") ? "/el/"
-                       : path.startsWith("/zh/") ? "/zh/" : "/";
-    })();
-    langSelect.addEventListener("change", () => { window.location.href = langSelect.value; });
-
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

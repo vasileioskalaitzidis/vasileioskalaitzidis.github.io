@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vasileioskalaitzidis.github.io/sitemap.xml
+Sitemap: https://www.vasileioskalaitzidis.com/sitemap.xml

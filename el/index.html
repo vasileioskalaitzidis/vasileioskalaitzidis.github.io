@@ -4,14 +4,21 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
-  <title>Vasileios Kalaitzidis — Αστροφυσική &amp; Κοσμολογία</title>
-  <meta name="description" content="Προσωπική ιστοσελίδα του Vasileios Kalaitzidis: έρευνα, δημοσιεύσεις, επικοινωνία." />
+  <title>Βασίλειος Καλαϊτζίδης — Αστροχημεία, Αστροφυσική &amp; Κοσμολογία</title>
+  <meta name="description" content="Βασίλειος Καλαϊτζίδης — υποψήφιος διδάκτορας στο Αστεροσκοπείο του Λέιντεν. Μελετά τα άλατα σε πρωτοαστρικά περιβάλλοντα με το JWST. Έρευνα σε αστροχημεία, αστροφυσική ακτίνων γ και κοσμολογία." />
 
-  <link rel="canonical" href="https://vasileioskalaitzidis.github.io/el/" />
-  <link rel="alternate" hreflang="en" href="https://vasileioskalaitzidis.github.io/" />
-  <link rel="alternate" hreflang="el" href="https://vasileioskalaitzidis.github.io/el/" />
-  <link rel="alternate" hreflang="zh" href="https://vasileioskalaitzidis.github.io/zh/" />
-  <link rel="alternate" hreflang="x-default" href="https://vasileioskalaitzidis.github.io/" />
+  <link rel="canonical" href="https://www.vasileioskalaitzidis.com/el/" />
+  <link rel="alternate" hreflang="en" href="https://www.vasileioskalaitzidis.com/" />
+  <link rel="alternate" hreflang="el" href="https://www.vasileioskalaitzidis.com/el/" />
+  <link rel="alternate" hreflang="zh" href="https://www.vasileioskalaitzidis.com/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.vasileioskalaitzidis.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="el_GR" />
+  <meta property="og:title" content="Βασίλειος Καλαϊτζίδης" />
+  <meta property="og:description" content="Υποψήφιος διδάκτορας στο Αστεροσκοπείο του Λέιντεν. Αστροχημεία, αστροφυσική ακτίνων γ και κοσμολογία." />
+  <meta property="og:url" content="https://www.vasileioskalaitzidis.com/el/" />
+  <meta property="og:image" content="https://www.vasileioskalaitzidis.com/assets/img/website.top.png" />
 
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -22,622 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400;500;600&family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
-
-  <style>
-    :root{
-      --f-display: "Fraunces", ui-serif, Georgia, "Times New Roman", serif;
-      --f-body:    "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
-      --f-mono:    "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-
-      --bg:        #0a0a0d;
-      --bg-2:      #101015;
-      --surface:   #15161c;
-      --line:      rgba(236, 231, 217, .08);
-      --line-2:    rgba(236, 231, 217, .18);
-      --text:      #ece7d9;
-      --text-2:    #a39f94;
-      --muted:     #6b6860;
-      --accent:    #d9b269;
-      --accent-br: #f0c57b;
-
-      --max: 1180px;
-      --pad: 32px;
-      --ease:     cubic-bezier(.2, .7, .2, 1);
-      --ease-out: cubic-bezier(.16, 1, .3, 1);
-    }
-
-    *{ box-sizing: border-box; }
-    html{ scroll-behavior: smooth; }
-    body{
-      margin: 0;
-      font-family: var(--f-body);
-      font-size: 16.5px;
-      line-height: 1.65;
-      color: var(--text);
-      background: var(--bg);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-    ::selection{ background: var(--accent); color: #0a0a0d; }
-    a{ color: inherit; text-decoration: none; }
-
-    .wrap{ max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
-
-    /* ---------- Scroll progress ---------- */
-    .progress{
-      position: fixed; top: 0; left: 0;
-      height: 2px; width: 0%;
-      background: var(--accent);
-      z-index: 100;
-      transition: width .1s linear;
-      box-shadow: 0 0 10px rgba(217, 178, 105, .5);
-    }
-
-    /* ---------- Navigation ---------- */
-    .nav{
-      position: fixed; top: 0; left: 0; right: 0;
-      z-index: 50;
-      padding: 22px 0;
-      background: rgba(10, 10, 13, .55);
-      backdrop-filter: blur(16px) saturate(140%);
-      -webkit-backdrop-filter: blur(16px) saturate(140%);
-      border-bottom: 1px solid transparent;
-      transition: padding .35s var(--ease), background .35s var(--ease), border-color .35s var(--ease);
-    }
-    .nav.scrolled{
-      padding: 14px 0;
-      background: rgba(10, 10, 13, .82);
-      border-bottom-color: var(--line);
-    }
-    .nav-inner{
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 20px; flex-wrap: wrap;
-    }
-    .brand{
-      font-family: var(--f-display);
-      font-weight: 500;
-      font-size: 19px;
-      letter-spacing: .01em;
-      display: inline-flex; align-items: center; gap: .65em;
-    }
-    .brand-icon{
-      width: 30px; height: 30px;
-      object-fit: contain;
-      border-radius: 4px;
-      display: block;
-      flex: 0 0 auto;
-    }
-    .brand .mono{
-      font-family: var(--f-mono);
-      font-weight: 400;
-      font-size: 10.5px;
-      letter-spacing: .25em;
-      text-transform: uppercase;
-      color: var(--text-2);
-    }
-    .links{ display: flex; align-items: center; gap: 28px; }
-    .links a{
-      font-family: var(--f-mono);
-      font-size: 11.5px;
-      letter-spacing: .22em;
-      text-transform: uppercase;
-      color: var(--text-2);
-      padding: 6px 0;
-      position: relative;
-      transition: color .3s var(--ease);
-    }
-    .links a .n{ color: var(--accent); margin-right: .6em; opacity: .9; }
-    .links a::after{
-      content: "";
-      position: absolute; left: 0; right: 0; bottom: 0;
-      height: 1px; background: var(--accent);
-      transform: scaleX(0); transform-origin: left;
-      transition: transform .5s var(--ease-out);
-    }
-    .links a:hover{ color: var(--text); }
-    .links a:hover::after{ transform: scaleX(1); }
-
-    .menu-btn{
-      display: none;
-      background: transparent;
-      border: 1px solid var(--line-2);
-      color: var(--text);
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
-      padding: 8px 12px; border-radius: 2px; cursor: pointer;
-    }
-
-    .lang-select{
-      appearance: none; -webkit-appearance: none;
-      background: transparent;
-      border: 1px solid var(--line-2);
-      color: var(--text-2);
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
-      padding: 8px 28px 8px 10px;
-      border-radius: 2px; cursor: pointer;
-      background-image:
-        linear-gradient(45deg, transparent 50%, var(--text-2) 50%),
-        linear-gradient(135deg, var(--text-2) 50%, transparent 50%);
-      background-position: calc(100% - 14px) 52%, calc(100% - 9px) 52%;
-      background-size: 5px 5px;
-      background-repeat: no-repeat;
-      transition: border-color .25s var(--ease), color .25s var(--ease);
-    }
-    .lang-select:hover{ color: var(--text); border-color: var(--text-2); }
-    .lang-select option{ background: var(--bg-2); color: var(--text); }
-
-    /* ---------- Hero ---------- */
-    .hero{
-      position: relative;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      padding: 120px 0 40px;
-      overflow: hidden;
-    }
-    .hero-bg{
-      position: absolute; inset: -4%;
-      background-image: url("/assets/img/website.top.png");
-      background-size: cover;
-      background-position: center;
-      will-change: transform;
-      transform: translate3d(0, 0, 0) scale(1.04);
-    }
-    .hero-veil{
-      position: absolute; inset: 0;
-      background:
-        radial-gradient(ellipse 80% 60% at 50% 50%, rgba(10,10,13,.55) 0%, rgba(10,10,13,.88) 70%, rgba(10,10,13,.96) 100%),
-        linear-gradient(180deg, rgba(10,10,13,.35) 0%, transparent 20%, transparent 80%, var(--bg) 100%);
-    }
-    .hero-grain{
-      position: absolute; inset: 0;
-      opacity: .35; mix-blend-mode: overlay; pointer-events: none;
-      background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='200' height='200' filter='url(%23n)' opacity='.55'/></svg>");
-    }
-
-    .hero-inner{
-      position: relative; text-align: center;
-      max-width: 1000px; padding: 0 20px;
-      margin: 0 auto;
-      flex: 1 1 auto;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      width: 100%;
-    }
-    .eyebrow{
-      display: inline-flex; align-items: center; gap: 12px;
-      font-family: var(--f-mono);
-      font-size: 11px;
-      letter-spacing: .38em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 44px;
-    }
-    .eyebrow .dot{
-      width: 5px; height: 5px; border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 12px var(--accent);
-    }
-    .hero-name{
-      font-family: var(--f-display);
-      font-weight: 400;
-      font-size: clamp(58px, 11vw, 148px);
-      line-height: .92;
-      letter-spacing: -.03em;
-      margin: 0;
-      color: #f4efe1;
-      font-variation-settings: "opsz" 144, "SOFT" 100;
-    }
-    .hero-name .given{ display: block; }
-    .hero-name .family{
-      display: block;
-      font-style: italic;
-      font-variation-settings: "opsz" 144, "SOFT" 80;
-      color: #fff;
-    }
-    .rule{
-      width: 72px; height: 1px;
-      background: var(--accent);
-      margin: 44px auto;
-      transform-origin: center;
-    }
-    .role{
-      font-family: var(--f-mono);
-      font-size: 12px;
-      letter-spacing: .28em;
-      text-transform: uppercase;
-      color: var(--text-2);
-      margin: 0;
-    }
-    .role .sep{ color: var(--muted); margin: 0 .6em; }
-
-    .hero-cta{
-      display: flex; justify-content: center; gap: 28px; flex-wrap: wrap;
-      margin-top: 44px;
-      font-family: var(--f-mono);
-      font-size: 11.5px;
-      letter-spacing: .22em;
-      text-transform: uppercase;
-    }
-    .hero-cta a{
-      position: relative;
-      color: var(--text);
-      padding-bottom: 4px;
-    }
-    .hero-cta a::after{
-      content: "";
-      position: absolute; left: 0; right: 0; bottom: 0;
-      height: 1px; background: var(--accent);
-      transform: scaleX(.4); transform-origin: left;
-      transition: transform .5s var(--ease-out);
-    }
-    .hero-cta a:hover::after{ transform: scaleX(1); }
-
-    .hero-scroll{
-      position: relative;
-      margin: 60px auto 0;
-      font-family: var(--f-mono);
-      font-size: 10px; letter-spacing: .3em; text-transform: uppercase;
-      color: var(--text-2);
-      display: flex; flex-direction: column; align-items: center; gap: 10px;
-      flex: 0 0 auto;
-    }
-    .hero-scroll .tick{
-      width: 1px; height: 40px;
-      background: linear-gradient(to bottom, var(--accent), transparent);
-      animation: tick 2.4s infinite var(--ease-out);
-      transform-origin: top;
-    }
-    @keyframes tick{
-      0%   { transform: scaleY(0); opacity: 0; transform-origin: top; }
-      35%  { transform: scaleY(1); opacity: 1; transform-origin: top; }
-      70%  { transform: scaleY(1); opacity: 1; transform-origin: bottom; }
-      100% { transform: scaleY(0); opacity: 0; transform-origin: bottom; }
-    }
-
-    /* ---------- Sections ---------- */
-    main{ position: relative; }
-    section{ padding: 120px 0; position: relative; }
-    section:first-of-type{ padding-top: 100px; }
-
-    .sec-head{ text-align: center; margin-bottom: 80px; }
-    .sec-num{
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .32em; text-transform: uppercase;
-      color: var(--accent); margin: 0 0 18px;
-    }
-    .sec-title{
-      font-family: var(--f-display);
-      font-weight: 400; font-style: italic;
-      font-size: clamp(42px, 6.5vw, 76px);
-      line-height: 1; letter-spacing: -.025em;
-      margin: 0; color: #f4efe1;
-      font-variation-settings: "opsz" 120, "SOFT" 50;
-    }
-    .sec-sub{
-      font-family: var(--f-mono);
-      font-size: 11.5px; letter-spacing: .22em; text-transform: uppercase;
-      color: var(--muted); margin: 18px 0 0;
-    }
-
-    /* ---------- About ---------- */
-    .about-grid{
-      display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      gap: 72px;
-      align-items: start;
-    }
-    .about-text p{ margin: 0 0 18px; color: var(--text); }
-    .about-text p:first-child::first-letter{
-      font-family: var(--f-display);
-      font-weight: 400; font-style: italic;
-      font-size: 4.6em; line-height: .9;
-      float: left;
-      padding: .05em .12em 0 0;
-      color: var(--accent);
-      font-variation-settings: "opsz" 144, "SOFT" 80;
-    }
-    .about-text a{
-      color: var(--text);
-      border-bottom: 1px solid var(--line-2);
-      transition: color .25s var(--ease), border-color .25s var(--ease);
-    }
-    .about-text a:hover{ color: var(--accent); border-color: var(--accent); }
-
-    .tags{
-      display: flex; flex-wrap: wrap; gap: 8px;
-      margin-top: 28px;
-    }
-    .tag{
-      font-family: var(--f-mono);
-      font-size: 10.5px; letter-spacing: .15em; text-transform: uppercase;
-      color: var(--text-2);
-      padding: 6px 12px;
-      border: 1px solid var(--line-2);
-      border-radius: 2px;
-    }
-
-    figure{ margin: 0; }
-    figure img{
-      display: block; width: 100%; height: auto;
-      border-radius: 3px;
-      background: var(--surface);
-    }
-    figcaption{
-      font-family: var(--f-mono);
-      font-size: 10.5px; letter-spacing: .18em; text-transform: uppercase;
-      color: var(--muted);
-      margin-top: 14px;
-      padding-left: 14px;
-      border-left: 1px solid var(--accent);
-      line-height: 1.7;
-    }
-
-    /* ---------- Research / projects ---------- */
-    .lead{
-      max-width: 760px;
-      margin: 0 auto 90px;
-      font-family: var(--f-display);
-      font-weight: 300;
-      font-size: 22px; line-height: 1.55; letter-spacing: -.005em;
-      color: var(--text-2);
-      text-align: center;
-      font-variation-settings: "opsz" 36, "SOFT" 50;
-    }
-
-    .project{
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 72px;
-      align-items: center;
-      padding: 80px 0;
-      border-top: 1px solid var(--line);
-    }
-    .project:last-of-type{ border-bottom: 1px solid var(--line); }
-    .project.flip .project-body{ order: 2; }
-    .project.flip figure{ order: 1; }
-
-    .project-num{
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .3em; text-transform: uppercase;
-      color: var(--accent); margin: 0 0 18px;
-    }
-    .project h3{
-      font-family: var(--f-display);
-      font-weight: 400;
-      font-size: clamp(26px, 2.6vw, 34px);
-      line-height: 1.15; letter-spacing: -.015em;
-      margin: 0 0 14px; color: #f4efe1;
-      font-variation-settings: "opsz" 72, "SOFT" 40;
-    }
-    .project-meta{
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .16em; text-transform: uppercase;
-      color: var(--muted); margin: 0 0 22px;
-    }
-    .project p{ margin: 0 0 16px; }
-    .project a{
-      color: var(--accent);
-      border-bottom: 1px solid transparent;
-      transition: border-color .25s var(--ease);
-    }
-    .project a:hover{ border-color: var(--accent); }
-    .project .project-extra{
-      display: inline-block; margin-top: 8px;
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
-    }
-    .project .project-extra::after{ content: " →"; }
-    .project figure{ transition: transform .6s var(--ease-out); }
-    .project figure:hover{ transform: translateY(-4px); }
-
-    /* ---------- Publications ---------- */
-    .pubs{
-      list-style: none; padding: 0;
-      margin: 0 auto; max-width: 920px;
-    }
-    .pubs li{
-      display: grid;
-      grid-template-columns: 64px 1fr auto;
-      gap: 28px;
-      padding: 36px 4px;
-      border-top: 1px solid var(--line);
-      transition: background .4s var(--ease), padding-left .4s var(--ease), box-shadow .4s var(--ease);
-      align-items: baseline;
-    }
-    .pubs li:last-child{ border-bottom: 1px solid var(--line); }
-    .pubs li:hover{ background: rgba(217, 178, 105, .035); }
-    .pub-num{
-      font-family: var(--f-display);
-      font-style: italic; font-weight: 400;
-      font-size: 28px; line-height: 1;
-      color: var(--accent);
-      font-variation-settings: "opsz" 72, "SOFT" 100;
-    }
-    .pub-body h4{
-      font-family: var(--f-display);
-      font-weight: 400;
-      font-size: 22px; line-height: 1.3; letter-spacing: -.01em;
-      margin: 0 0 10px; color: #f4efe1;
-    }
-    .pub-body h4 a{
-      background-image: linear-gradient(var(--accent), var(--accent));
-      background-repeat: no-repeat;
-      background-size: 0 1px;
-      background-position: 0 100%;
-      transition: background-size .5s var(--ease-out), color .3s var(--ease);
-    }
-    .pub-body h4 a:hover{
-      background-size: 100% 1px;
-      color: var(--accent);
-    }
-    .pub-meta{
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .15em; text-transform: uppercase;
-      color: var(--muted); margin: 0;
-    }
-    .pub-year{
-      font-family: var(--f-display);
-      font-style: italic; font-size: 15px;
-      color: var(--text-2); white-space: nowrap;
-    }
-    .pubs li.is-highlighted{
-      background: rgba(217, 178, 105, .08);
-      box-shadow: inset 3px 0 0 var(--accent);
-      padding-left: 14px;
-    }
-
-    .pub-external{
-      display: flex; justify-content: center; gap: 28px;
-      margin-top: 56px;
-      font-family: var(--f-mono);
-      font-size: 11.5px; letter-spacing: .22em; text-transform: uppercase;
-      color: var(--text-2);
-      flex-wrap: wrap;
-    }
-    .pub-external a{
-      color: var(--text);
-      padding-bottom: 4px;
-      border-bottom: 1px solid var(--line-2);
-      transition: color .25s var(--ease), border-color .25s var(--ease);
-    }
-    .pub-external a:hover{ color: var(--accent); border-color: var(--accent); }
-
-    /* ---------- Contact ---------- */
-    .contact-grid{
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      max-width: 880px; margin: 0 auto;
-    }
-    .contact-card{
-      padding: 36px;
-      border: 1px solid var(--line);
-      border-radius: 3px;
-      background: linear-gradient(180deg, rgba(236,231,217,.015), transparent);
-      transition: border-color .35s var(--ease), transform .35s var(--ease), background .35s var(--ease);
-    }
-    .contact-card:hover{
-      border-color: var(--line-2);
-      transform: translateY(-3px);
-      background: linear-gradient(180deg, rgba(217,178,105,.04), transparent);
-    }
-    .contact-label{
-      font-family: var(--f-mono);
-      font-size: 10.5px; letter-spacing: .3em; text-transform: uppercase;
-      color: var(--accent); margin: 0 0 16px;
-    }
-    .contact-card p, .contact-card address{
-      font-style: normal;
-      font-family: var(--f-display);
-      font-size: 18px; line-height: 1.5; letter-spacing: -.005em;
-      color: var(--text); margin: 0;
-      font-variation-settings: "opsz" 24, "SOFT" 30;
-    }
-    .contact-card a{
-      color: var(--text);
-      border-bottom: 1px solid var(--line-2);
-      transition: color .25s var(--ease), border-color .25s var(--ease);
-    }
-    .contact-card a:hover{ color: var(--accent); border-color: var(--accent); }
-
-    /* ---------- Footer ---------- */
-    footer{
-      padding: 60px 0 40px;
-      border-top: 1px solid var(--line);
-      margin-top: 80px;
-    }
-    .foot{
-      display: flex; justify-content: space-between; align-items: center;
-      flex-wrap: wrap; gap: 16px;
-      font-family: var(--f-mono);
-      font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    /* ---------- Scroll reveal ---------- */
-    .reveal{
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity .9s var(--ease-out), transform .9s var(--ease-out);
-      will-change: opacity, transform;
-    }
-    .reveal.is-visible{ opacity: 1; transform: none; }
-
-    /* ---------- Hero entrance stagger ---------- */
-    .hero .eyebrow, .hero-name .given, .hero-name .family,
-    .hero .role, .hero-cta a, .hero-scroll{
-      animation: rise 1.1s var(--ease-out) both;
-    }
-    .hero .eyebrow        { animation-delay: .05s; }
-    .hero-name .given     { animation-delay: .18s; }
-    .hero-name .family    { animation-delay: .32s; }
-    .hero .rule{
-      animation: grow 1s var(--ease-out) .55s both;
-    }
-    .hero .role           { animation-delay: .82s; }
-    .hero-cta a:nth-child(1){ animation-delay: 1.00s; }
-    .hero-cta a:nth-child(2){ animation-delay: 1.08s; }
-    .hero-cta a:nth-child(3){ animation-delay: 1.16s; }
-    .hero-scroll          { animation-delay: 1.35s; }
-
-    @keyframes rise{
-      from{ opacity: 0; transform: translateY(22px); }
-      to  { opacity: 1; transform: none; }
-    }
-    @keyframes grow{
-      from{ opacity: 0; transform: scaleX(0); }
-      to  { opacity: 1; transform: scaleX(1); }
-    }
-
-    /* ---------- Reduced motion ---------- */
-    @media (prefers-reduced-motion: reduce){
-      *, *::before, *::after{
-        animation-duration: .001ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .001ms !important;
-        scroll-behavior: auto !important;
-      }
-      .reveal{ opacity: 1; transform: none; }
-      .hero-scroll .tick{ animation: none; opacity: .4; }
-    }
-
-    /* ---------- Responsive ---------- */
-    @media (max-width: 900px){
-      :root{ --pad: 22px; }
-      .nav{ padding: 14px 0; }
-      .links{ display: none; }
-      .links.open{
-        display: flex; flex-direction: column; align-items: stretch;
-        gap: 0; width: 100%;
-        padding: 14px 0 4px;
-      }
-      .links.open a{ padding: 12px 0; border-bottom: 1px solid var(--line); }
-      .menu-btn{ display: inline-block; }
-
-      section{ padding: 80px 0; }
-      .sec-head{ margin-bottom: 56px; }
-      .about-grid{ grid-template-columns: 1fr; gap: 40px; }
-      .about-text p:first-child::first-letter{ font-size: 3.6em; }
-      .project{ grid-template-columns: 1fr; gap: 32px; padding: 56px 0; }
-      .project.flip .project-body{ order: 1; }
-      .project.flip figure{ order: 2; }
-      .lead{ font-size: 18px; margin-bottom: 64px; }
-
-      .pubs li{ grid-template-columns: 40px 1fr; row-gap: 8px; padding: 28px 4px; }
-      .pub-year{ grid-column: 2; margin-top: 6px; }
-
-      .contact-grid{ grid-template-columns: 1fr; gap: 20px; }
-      .contact-card{ padding: 26px; }
-      .hero-cta{ gap: 18px; }
-      .hero{ min-height: 92vh; padding: 100px 20px 30px; }
-      .hero-scroll{ margin-top: 40px; }
-    }
-  </style>
-
+  <link rel="stylesheet" href="/assets/css/site.css" />
   <style>
     /* Greek: extend display stack with EB Garamond, which has full Greek support */
     :root{
@@ -654,7 +46,7 @@
     <div class="wrap nav-inner">
       <a class="brand" href="#top">
         <img class="brand-icon" src="/assets/img/VKicon.png" alt="VK" />
-        <span class="mono">Kalaitzidis</span>
+        <span class="mono">Καλαϊτζίδης</span>
       </a>
 
       <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Μενού</button>
@@ -664,13 +56,14 @@
         <a href="#research"><span class="n">02</span>Έρευνα</a>
         <a href="#publications"><span class="n">03</span>Δημοσιεύσεις</a>
         <a href="#contact"><span class="n">04</span>Επικοινωνία</a>
+        <a href="/photography/?lang=el"><span class="n">05</span>Φωτογραφία</a>
       </div>
 
-      <select class="lang-select" id="langSelect" aria-label="Επιλογή γλώσσας">
-        <option value="/">EN</option>
-        <option value="/el/">EL</option>
-        <option value="/zh/">ZH</option>
-      </select>
+      <div class="lang-switch" role="navigation" aria-label="Γλώσσα">
+        <a href="/" hreflang="en" lang="en">EN</a>
+        <a href="/el/" hreflang="el" lang="el" aria-current="true">EL</a>
+        <a href="/zh/" hreflang="zh" lang="zh">ZH</a>
+      </div>
     </div>
   </nav>
 
@@ -678,38 +71,37 @@
   <header class="hero" id="top">
     <div class="hero-bg" id="heroBg"></div>
     <div class="hero-veil"></div>
+    <canvas class="hero-stars" id="heroStars" aria-hidden="true"></canvas>
     <div class="hero-grain"></div>
 
     <div class="hero-inner">
       <p class="eyebrow">
         <span class="dot"></span>
-        Προφίλ · 2026
+        Τώρα · JWST &amp; διαστρικά άλατα
       </p>
 
       <h1 class="hero-name">
-        <span class="given">Vasileios</span>
-        <span class="family">Kalaitzidis</span>
+        <span class="given">Βασίλειος</span>
+        <span class="family">Καλαϊτζίδης</span>
       </h1>
 
       <div class="rule"></div>
 
       <p class="role">
-        Επισκέπτης Ερευνητής
+        Υποψήφιος Διδάκτορας
         <span class="sep">·</span>
-        APC Παρίσι
-        <span class="sep">/</span>
-        TDLI Σαγκάη
+        Αστεροσκοπείο του Λέιντεν
       </p>
 
       <div class="hero-cta">
+        <a class="primary" href="/assets/US_cv.pdf">Βιογραφικό</a>
+        <a href="mailto:kalaitzidis@strw.leidenuniv.nl">Email</a>
         <a href="https://www.linkedin.com/in/vasileios-kalaitzidis">LinkedIn</a>
-        <a href="mailto:vasileioskalaitzidis02@gmail.com">Email</a>
-        <a href="assets/US_cv.pdf">Βιογραφικό</a>
       </div>
     </div>
 
     <div class="hero-scroll">
-      <span>Scroll</span>
+      <span>Κύλιση</span>
       <span class="tick"></span>
     </div>
   </header>
@@ -727,24 +119,52 @@
         <div class="about-grid reveal">
           <div class="about-text">
             <p>
-              Ονομάζομαι Βασίλειος Καλαϊτζίδης και κατάγομαι από την Αθήνα. Αυτή την περίοδο είμαι Visiting Research Student στο Tsung-Dao Lee Institute του Shanghai Jiao Tong University (TDLI, SJTU) και στο AstroParticle and Cosmology Laboratory της Université Paris Cité, όπου ασχολούμαι με την αστροφυσική ακτίνων γ υπερυψηλής ενέργειας, αξιοποιώντας δεδομένα από το Large High Altitude Air Shower Observatory (LHAASO), υπό την επίβλεψη των Dr. Gwenael Giacinti και Dr. Hao Zhou.
+              Ονομάζομαι Βασίλειος Καλαϊτζίδης και κατάγομαι από την Αθήνα. Από τον Σεπτέμβριο του 2026 είμαι υποψήφιος διδάκτορας στο Αστεροσκοπείο του Πανεπιστημίου του Λέιντεν (Leiden Observatory), υπό την επίβλεψη της καθηγήτριας Ewine van Dishoeck και της Δρ. Melissa McClure, και μέλος του <a href="https://phys.au.dk/intercat/people-at-intercat/vasileios-kalaitzidis">Κέντρου Διαστρικής Κατάλυσης (InterCat)</a>. Στο διδακτορικό μου συνδυάζω παρατηρήσεις του διαστημικού τηλεσκοπίου JWST με νέα εργαστηριακά φάσματα, για να παρακολουθήσω τα άλατα σε πρωτοαστρικά περιβάλλοντα, από τα μοριακά νέφη έως τους πρωτοπλανητικούς δίσκους.
             </p>
             <p>
-              Αποφοίτησα από το University of St Andrews το 2025 με MPhys στη Θεωρητική Φυσική (First-Class Honours). Η διπλωματική μου εργασία εκπονήθηκε υπό την επίβλεψη του Dr. Martin Dominik, ενώ το 2024 πέρασα ένα εξάμηνο στο Purdue University ως exchange student. Υπήρξα επίσης Gruber-funded Research Student στο European Southern Observatory με την Dr. Pooneh Nazari, και έχω πραγματοποιήσει έρευνα με χρηματοδότηση από τη Royal Astronomical Society (RAS) υπό την επίβλεψη του Dr. Indranil Banik.
+              Πριν από το Λέιντεν ήμουν επισκέπτης ερευνητής στο Εργαστήριο Αστροσωματιδιακής Φυσικής και Κοσμολογίας (APC) στο Παρίσι και στο Ινστιτούτο Tsung-Dao Lee του Πανεπιστημίου Jiao Tong της Σαγκάης (TDLI), όπου ασχολήθηκα με την αστροφυσική ακτίνων γ υπερυψηλής ενέργειας με το παρατηρητήριο LHAASO, υπό την επίβλεψη των Δρ. Gwenael Giacinti και Δρ. Hao Zhou. Αποφοίτησα από το Πανεπιστήμιο του St Andrews το 2025 με μεταπτυχιακό δίπλωμα (MPhys) στη Θεωρητική Φυσική, με άριστα (First-Class Honours).
             </p>
-            <p>Τα ερευνητικά μου ενδιαφέροντα καλύπτουν την αστρονομία ακτίνων γ, τα πρωτοαστρικά συστήματα και την κοσμολογία.</p>
+            <p>Τα ευρύτερα ερευνητικά μου ενδιαφέροντα καλύπτουν την αστροχημεία, την αστρονομία ακτίνων γ και την κοσμολογία. Επιλέξτε ένα θέμα για να φιλτράρετε την έρευνά μου:</p>
 
             <div class="tags">
-              <span class="tag">Αστρονομία ακτίνων γ</span>
-              <span class="tag">Κοσμολογία</span>
-              <span class="tag">Πρωτοαστρικά συστήματα</span>
-              <span class="tag">Microlensing</span>
-              <span class="tag">Machine learning</span>
+              <button type="button" class="tag" data-topic="astrochem">Αστροχημεία</button>
+              <button type="button" class="tag" data-topic="gamma">Αστρονομία ακτίνων γ</button>
+              <button type="button" class="tag" data-topic="cosmo">Κοσμολογία</button>
+              <button type="button" class="tag" data-topic="lensing">Βαρυτικοί μικροφακοί</button>
+              <button type="button" class="tag" data-topic="ml">Μηχανική μάθηση</button>
             </div>
+
+            <ol class="timeline" aria-label="Πορεία">
+              <li class="now">
+                <span class="when">Σεπ 2026 – σήμερα</span>
+                <span class="what">Υποψήφιος Διδάκτορας</span>
+                <span class="where">Αστεροσκοπείο του Λέιντεν, Πανεπιστήμιο του Λέιντεν · InterCat</span>
+              </li>
+              <li>
+                <span class="when">2026</span>
+                <span class="what">Επισκέπτης ερευνητής</span>
+                <span class="where">APC Παρίσι &amp; TDLI, Πανεπιστήμιο Jiao Tong της Σαγκάης</span>
+              </li>
+              <li>
+                <span class="when">Καλοκαίρι 2025</span>
+                <span class="what">Ερευνητής με υποτροφία Gruber</span>
+                <span class="where">Ευρωπαϊκό Νότιο Αστεροσκοπείο (ESO)</span>
+              </li>
+              <li>
+                <span class="when">2025</span>
+                <span class="what">MPhys Θεωρητικής Φυσικής, με άριστα</span>
+                <span class="where">Πανεπιστήμιο του St Andrews</span>
+              </li>
+              <li>
+                <span class="when">2024</span>
+                <span class="what">Εξάμηνο ανταλλαγής · Θερινή υποτροφία RAS</span>
+                <span class="where">Πανεπιστήμιο Purdue · Πανεπιστήμιο του St Andrews</span>
+              </li>
+            </ol>
           </div>
 
           <figure>
-            <img src="/assets/img/IMG_4670.JPG" alt="Πορτραίτο του Vasileios Kalaitzidis" />
+            <img src="/assets/img/IMG_4670.JPG" alt="Πορτραίτο του Βασίλειου Καλαϊτζίδη" />
             <figcaption>Πορτραίτο — 2025</figcaption>
           </figure>
         </div>
@@ -757,99 +177,152 @@
         <header class="sec-head reveal">
           <p class="sec-num">§ 02</p>
           <h2 class="sec-title">Έρευνα</h2>
-          <p class="sec-sub">Επιλεγμένα έργα &amp; τρέχουσα δουλειά</p>
+          <p class="sec-sub">Τρέχοντα &amp; προηγούμενα έργα</p>
         </header>
 
-        <p class="lead reveal">
-          Η έρευνά μου καλύπτει τη χημεία πρωτοαστρικών συστημάτων, τη Hubble tension, τη διάχυτη περίσσεια ακτίνων γ υπερυψηλής ενέργειας και την ανάκτηση αστρικών ατμοσφαιρών από microlensing — γεφυρώνοντας αριθμητική μοντελοποίηση, παρατήρηση και machine learning.
-        </p>
 
-        <article class="project reveal">
+        <p class="lead reveal">
+          Η έρευνά μου καλύπτει τα διαστρικά άλατα και τη χημεία πρωτοαστρικών συστημάτων, την ένταση του Hubble, τη διάχυτη περίσσεια ακτίνων γ υπερυψηλής ενέργειας και την ανάκτηση αστρικών ατμοσφαιρών από βαρυτικούς μικροφακούς. Οι μέθοδοί μου εκτείνονται από τη φασματοσκοπία με το JWST και τα εργαστηριακά δεδομένα έως την αριθμητική μοντελοποίηση και τη μηχανική μάθηση.
+        </p>
+        <div class="filters reveal" id="filters" role="group" aria-label="Φιλτράρισμα έργων ανά θέμα">
+          <button type="button" class="tag" data-topic="all" aria-pressed="true">Όλα</button>
+          <button type="button" class="tag" data-topic="astrochem" aria-pressed="false">Αστροχημεία</button>
+          <button type="button" class="tag" data-topic="gamma" aria-pressed="false">Ακτίνες γ</button>
+          <button type="button" class="tag" data-topic="cosmo" aria-pressed="false">Κοσμολογία</button>
+          <button type="button" class="tag" data-topic="lensing" aria-pressed="false">Μικροφακοί</button>
+          <button type="button" class="tag" data-topic="ml" aria-pressed="false">Μηχανική μάθηση</button>
+        </div>
+
+        <article class="project reveal" data-topics="astrochem">
           <div class="project-body">
-            <p class="project-num">Έργο 01</p>
-            <h3>Χημεία Πρωτοαστρικών Συστημάτων</h3>
-            <p class="project-meta">ESO · Καλοκαίρι 2025 · με Dr. Pooneh Nazari</p>
+            <p class="project-num">Έργο 01 <span class="now-pill">Τώρα</span></p>
+            <h3>Άλατα σε Πρωτοαστρικά Περιβάλλοντα</h3>
+            <p class="project-meta">Αστεροσκοπείο του Λέιντεν · Διδακτορικό · Σεπ 2026– · με την καθ. Ewine van Dishoeck &amp; τη Δρ. Melissa McClure</p>
             <p>
-              Στο European Southern Observatory με την Dr. Pooneh Nazari εξετάζουμε πρόσφατες αποκλίσεις μεταξύ λόγων αφθονίας αερίου και πάγου που αναφέρθηκαν από το JOYS survey. Μέσω radiative-transfer modelling διερευνούμε αν η μεταβολή μόνο της φυσικής δομής αρκεί για να αναπαράγει τις παρατηρησιακές διαφορές ή αν απαιτείται πιο σύνθετη χημεία.
+              Το διδακτορικό μου εστιάζει στα άλατα σε πρωτοαστρικά περιβάλλοντα. Με παρατηρήσεις του JWST παρακολουθώ πώς εξελίσσονται από τα μοριακά νέφη, μέσα από τα πρωτοαστρικά περιβλήματα, έως τους πρωτοπλανητικούς δίσκους.
             </p>
             <p>
-              Διαπιστώνουμε ότι οι δομικές επιδράσεις μπορούν να προκαλέσουν μετατοπίσεις τάξης μεγέθους στους εκτιμώμενους λόγους στηλοπυκνότητας — η γεωμετρία και οι συνθήκες δίσκου ή περιβλήματος επηρεάζουν σημαντικά αυτό που ερμηνεύουμε ως χημική διαφορά.
+              Συνδυάζω νέες εργαστηριακές μετρήσεις ημι-πυρίμαχων αλάτων με εμπειρική φασματική ανάλυση δεδομένων του JWST. Οι επιβλέπουσές μου ηγούνται πολλών προγραμμάτων του JWST, και η εργασία εντάσσεται στο Κέντρο Διαστρικής Κατάλυσης (InterCat).
             </p>
           </div>
           <figure>
-            <img src="/assets/img/CD_fin_page-0001.jpg" alt="Διαγράμματα στηλοπυκνότητας" />
-            <figcaption>Εικ. 1 — Λόγοι στηλοπυκνότητας υπό μεταβαλλόμενη γεωμετρία περιβλήματος</figcaption>
+            <div class="diagram" role="img" aria-label="Διάγραμμα: τα άλατα από το μοριακό νέφος στον πρωτοαστέρα και στον πρωτοπλανητικό δίσκο, με φάσματα JWST και εργαστηριακά δεδομένα">
+              <svg viewBox="0 0 420 190" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f0c57b" stop-opacity=".55"/><stop offset="1" stop-color="#f0c57b" stop-opacity="0"/></radialGradient>
+                  <radialGradient id="g2" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff4da"/><stop offset=".35" stop-color="#f0c57b"/><stop offset="1" stop-color="#f0c57b" stop-opacity="0"/></radialGradient>
+                  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#a39f94"/></marker>
+                </defs>
+                <g class="stage"><title>Μοριακό νέφος</title>
+                  <ellipse cx="62" cy="80" rx="48" ry="36" fill="url(#g1)"/>
+                  <circle cx="48" cy="72" r="2" fill="#ece7d9"/><circle cx="70" cy="90" r="1.6" fill="#ece7d9"/><circle cx="78" cy="68" r="1.3" fill="#ece7d9"/><circle cx="56" cy="94" r="1.2" fill="#d9b269"/>
+                  <text x="62" y="140" text-anchor="middle">Νέφος</text></g>
+                <line x1="118" y1="80" x2="152" y2="80" stroke="#a39f94" stroke-width="1" marker-end="url(#arr)"/>
+                <g class="stage"><title>Πρωτοαστέρας και περίβλημα</title>
+                  <circle cx="210" cy="80" r="38" fill="url(#g1)"/>
+                  <circle cx="210" cy="80" r="12" fill="url(#g2)"/>
+                  <path d="M210 80 L198 30 L222 30 z M210 80 L198 130 L222 130 z" fill="#ece7d9" opacity=".12"/>
+                  <text x="210" y="140" text-anchor="middle">Πρωτοαστέρας</text></g>
+                <line x1="262" y1="80" x2="296" y2="80" stroke="#a39f94" stroke-width="1" marker-end="url(#arr)"/>
+                <g class="stage"><title>Πρωτοπλανητικός δίσκος</title>
+                  <ellipse cx="356" cy="80" rx="54" ry="13" fill="none" stroke="#d9b269" stroke-width="1.2" opacity=".8"/>
+                  <ellipse cx="356" cy="80" rx="38" ry="8" fill="none" stroke="#d9b269" stroke-width="1" opacity=".5"/>
+                  <circle cx="356" cy="80" r="7" fill="url(#g2)"/>
+                  <text x="356" y="140" text-anchor="middle">Δίσκος</text></g>
+                <line x1="40" y1="166" x2="380" y2="166" stroke="#d9b269" stroke-width="1" opacity=".5"/>
+                <text x="210" y="184" text-anchor="middle" style="fill:#d9b269">Φάσματα JWST + εργαστήριο</text>
+              </svg>
+            </div>
+            <figcaption>Εικ. 1 — Τα άλατα από τα νέφη έως τους δίσκους όπου σχηματίζονται πλανήτες</figcaption>
           </figure>
         </article>
 
-        <article class="project flip reveal">
+        <article class="project flip reveal" data-topics="gamma">
           <div class="project-body">
             <p class="project-num">Έργο 02</p>
-            <h3>Τοπικό Κενό &amp; Λύσεις Όψιμου Χρόνου στη Hubble Tension</h3>
-            <p class="project-meta">RAS-funded · 2024–2025 · με Dr. Indranil Banik</p>
+            <h3>Η Διάχυτη Περίσσεια Ακτίνων γ Υπερυψηλής Ενέργειας</h3>
+            <p class="project-meta">TDLI &amp; APC · 2026 · με τους Δρ. Gwenael Giacinti &amp; Δρ. Hao Zhou</p>
             <p>
-              Σε <a href="#pub-void">μελέτη</a> με τον Indranil Banik — χρηματοδοτούμενη από RAS summer student grant (2024) — εξετάσαμε αν μια μεγάλη τοπική υποπυκνότητα («local void») μπορεί να εξηγήσει τα δεδομένα baryon acoustic oscillations. Τα void models προσαρμόζονται αισθητά καλύτερα σε μια εικοσαετή συλλογή μετρήσεων BAO σε σχέση με ομογενές μοντέλο βασισμένο στο Planck, μειώνοντας τη συνολική ένταση περίπου στο 1σ.
+              Στο TDLI στη Σαγκάη μελέτησα ποιο ποσοστό της διάχυτης περίσσειας ακτίνων γ υπερυψηλής ενέργειας που παρατηρεί το LHAASO στο γαλαξιακό επίπεδο μπορεί να αποδοθεί σε μη διακριτές πηγές: πάλσαρ, υπολείμματα υπερκαινοφανών και διπλά συστήματα ακτίνων γ.
             </p>
             <p>
-              Η έρευνα παρουσιάστηκε ως <a href="https://ras.ac.uk/news-and-press/research-highlights/earth-inside-huge-void-sound-big-bang-hints-so">Royal Astronomical Society research highlight</a>. Έχω επίσης συν-συγγράψει ανάλυση τροποποιημένης βαρύτητας <em>f(Q)</em> (<a href="#pub-fq">εργασία</a>) και συμμετείχα στο <a href="#pub-cosmoverse">CosmoVerse White Paper</a>.
+              Μοντελοποίησα τους πληθυσμούς και τη γαλαξιακή κατανομή τους μαζί με τα φαινόμενα διάδοσης, και προσάρμοσα τα αποτελέσματα στην απόκριση του οργάνου και στις μάσκες του LHAASO, παράγοντας χάρτες ουρανού HEALPix για άμεση σύγκριση προσομοιώσεων και δεδομένων.
             </p>
           </div>
           <figure>
-            <img src="/assets/img/m_staf781fig4.jpeg" alt="Προσαρμογή void model σε BAO" />
-            <figcaption>Εικ. 2 — Υπόλοιπα void-model σε εικοσαετή συλλογή μετρήσεων BAO</figcaption>
+            <img src="/assets/img/10052_2021_9414_Fig1_HTML.jpg" alt="Χάρτης διάχυτης ακτινοβολίας γ" loading="lazy" />
+            <figcaption>Εικ. 2 — Δομή της διάχυτης ακτινοβολίας γ μετά από μάσκα αντίστοιχη του LHAASO</figcaption>
           </figure>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-topics="astrochem">
           <div class="project-body">
             <p class="project-num">Έργο 03</p>
-            <h3>Διάχυτη Περίσσεια Ακτίνων γ Υπερυψηλής Ενέργειας</h3>
-            <p class="project-meta">TDLI · 2026– · με Dr. Gwenael Giacinti &amp; Dr. Hao Zhou</p>
+            <h3>Χημεία Πρωτοαστρικών Συστημάτων</h3>
+            <p class="project-meta">ESO · Καλοκαίρι 2025 · με τη Δρ. Pooneh Nazari</p>
             <p>
-              Στο TDLI (SJTU) διερευνώ ποιο ποσοστό της παρατηρούμενης από το LHAASO διάχυτης περίσσειας ακτίνων γ στο γαλαξιακό επίπεδο μπορεί να αποδοθεί σε αδιάκριτες πηγές — pulsars, supernova remnants και γ-ray binaries.
+              Ως ερευνητής με υποτροφία Gruber στο Ευρωπαϊκό Νότιο Αστεροσκοπείο, εργάστηκα με τη Δρ. Pooneh Nazari πάνω σε πρόσφατες αποκλίσεις ανάμεσα στους λόγους αφθονίας στην αέρια φάση και στον πάγο, όπως τις κατέγραψε η επισκόπηση JOYS. Με μοντέλα διάδοσης ακτινοβολίας εξετάσαμε αν οι διαφορές στη φυσική δομή αρκούν από μόνες τους για να αναπαραγάγουν τις παρατηρήσεις ή αν απαιτείται πλουσιότερη χημεία.
             </p>
             <p>
-              Μοντελοποιώ πληθυσμούς και γαλαξιακές κατανομές μαζί με φαινόμενα διάδοσης, και προσαρμόζω τα αποτελέσματα στην απόκριση οργάνου και στο masking του LHAASO, παράγοντας HEALPix sky maps για άμεση σύγκριση προσομοίωσης-δεδομένων.
+              Βρήκαμε ότι οι δομικές επιδράσεις μόνες τους μπορούν να μεταβάλουν τους εκτιμώμενους λόγους στηλοπυκνότητας κατά μία τάξη μεγέθους. Η γεωμετρία και οι συνθήκες του δίσκου ή του περιβλήματος επηρεάζουν έντονα ό,τι ερμηνεύουμε ως χημική διαφορά.
             </p>
           </div>
           <figure>
-            <img src="/assets/img/10052_2021_9414_Fig1_HTML.jpg" alt="Χάρτης διάχυτης ακτινοβολίας γ" />
-            <figcaption>Εικ. 3 — Διάχυτη δομή ακτίνων γ μετά από masking αντίστοιχο LHAASO</figcaption>
+            <img src="/assets/img/CD_fin_page-0001.jpg" alt="Διαγράμματα στηλοπυκνότητας" loading="lazy" />
+            <figcaption>Εικ. 3 — Λόγοι στηλοπυκνότητας για διαφορετικές γεωμετρίες περιβλήματος</figcaption>
           </figure>
         </article>
 
-        <article class="project flip reveal">
+        <article class="project flip reveal" data-topics="cosmo">
           <div class="project-body">
             <p class="project-num">Έργο 04</p>
-            <h3>Αστρικές Ατμόσφαιρες μέσω Microlensing Caustic Crossings</h3>
-            <p class="project-meta">University of St Andrews · 2024–2025 · με Dr. Martin Dominik</p>
+            <h3>Το Τοπικό Κενό &amp; Λύσεις Όψιμου Σύμπαντος στην Ένταση του Hubble</h3>
+            <p class="project-meta">Χρηματοδότηση RAS · 2024–2025 · με τον Δρ. Indranil Banik</p>
             <p>
-              Η διπλωματική μου εργασία εστίασε στην ανάκτηση μη παραμετρικών limb-darkening profiles από caustic crossings — κάτι που δεν έχει ξαναγίνει για fold caustics. Η μέθοδος χρησιμοποιεί finite-element και product-integration τεχνικές για την αντιστροφή του Fredholm integral που συνδέει το υποκείμενο προφίλ φωτεινότητας του άστρου με τη ροή κατά τη διάρκεια microlensing event.
+              Σε <a href="#pub-void">μελέτη</a> με τον Indranil Banik, με χρηματοδότηση από θερινή υποτροφία της Βασιλικής Αστρονομικής Εταιρείας (RAS) το 2024, εξετάσαμε αν μια μεγάλη τοπική υποπυκνότητα («τοπικό κενό») μπορεί να εξηγήσει τα δεδομένα των βαρυονικών ακουστικών ταλαντώσεων (BAO). Τα μοντέλα κενού προσαρμόζονται σαφώς καλύτερα σε μια συλλογή μετρήσεων BAO είκοσι ετών από ένα ομογενές μοντέλο βασισμένο στο Planck, μειώνοντας τη συνολική ένταση περίπου στο επίπεδο του 1σ.
             </p>
             <p>
-              Επεκτείνω τη δουλειά με machine learning inversion techniques που υπερτερούν σημαντικά των αριθμητικών baselines, με δημοσίευση υπό προετοιμασία.
+              Η εργασία προβλήθηκε ως <a href="https://ras.ac.uk/news-and-press/research-highlights/earth-inside-huge-void-sound-big-bang-hints-so">ερευνητική επισήμανση της Βασιλικής Αστρονομικής Εταιρείας</a>. Συνυπογράφω επίσης μια σύγκριση μέτρων της έντασης του Hubble και των BAO με πιθανές λύσεις στη βαρύτητα <em>f(Q)</em> (<a href="#pub-fq">δημοσίευση</a>) και συνέβαλα στη <a href="#pub-cosmoverse">Λευκή Βίβλο CosmoVerse</a>.
             </p>
-            <a class="project-extra" href="assets/mastersposter1.pdf">Αφίσα αρχικού σταδίου</a>
           </div>
           <figure>
-            <img src="/assets/img/0_003recovery.jpg" alt="Ανάκτηση limb-darkening" />
-            <figcaption>Εικ. 4 — Ανακτημένο προφίλ limb-darkening από fold-caustic crossing</figcaption>
+            <img src="/assets/img/m_staf781fig4.jpeg" alt="Προσαρμογή μοντέλου κενού σε δεδομένα BAO" loading="lazy" />
+            <figcaption>Εικ. 4 — Υπόλοιπα του μοντέλου κενού σε συλλογή μετρήσεων BAO είκοσι ετών</figcaption>
           </figure>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-topics="lensing ml">
           <div class="project-body">
             <p class="project-num">Έργο 05</p>
-            <h3>Διάκριση Σήματος / Θορύβου στον Ανιχνευτή XENONnT</h3>
-            <p class="project-meta">Purdue University · Άνοιξη 2024 · με Dr. Husheng Guan</p>
+            <h3>Αστρικές Ατμόσφαιρες από Διελεύσεις Καυστικών Βαρυτικών Μικροφακών</h3>
+            <p class="project-meta">Πανεπιστήμιο του St Andrews · 2024–2025 · με τον Δρ. Martin Dominik</p>
             <p>
-              Με τον συμφοιτητή μου Divij Agarwal και το Purdue XENONnT group, κατασκεύασα machine learning classifier για διαχωρισμό σήματος από θόρυβο υποβάθρου, εκπαιδεύοντας σε δεδομένα από πηγή νετρονίων υττρίου-βηρυλλίου στα 152 keV — calibration proxy για WIMP nuclear recoils.
+              Η διπλωματική μου εργασία ανέκτησε μη παραμετρικά προφίλ αμαύρωσης χείλους (limb darkening) από διελεύσεις καυστικών, κάτι που δεν είχε γίνει ποτέ για καυστικές τύπου πτυχής (fold). Η μέθοδος χρησιμοποιεί τεχνικές πεπερασμένων στοιχείων και ολοκλήρωσης γινομένου για την αντιστροφή του ολοκληρώματος Fredholm που συνδέει το προφίλ φωτεινότητας του άστρου με τη ροή που παρατηρείται κατά τη διάρκεια ενός φαινομένου μικροφακού.
             </p>
-            <a class="project-extra" href="assets/PurduePoster (1).pdf">Αφίσα από ερευνητικό συνέδριο</a>
+            <p>
+              Επεκτείνω τη δουλειά με τεχνικές αντιστροφής μέσω μηχανικής μάθησης, που ξεπερνούν σαφώς τις αριθμητικές μεθόδους αναφοράς. Μια δημοσίευση βρίσκεται υπό προετοιμασία.
+            </p>
+            <a class="project-extra" href="/assets/mastersposter1.pdf">Αφίσα αρχικού σταδίου</a>
           </div>
           <figure>
-            <img src="/assets/img/purduexenon.JPG" alt="Purdue XENONnT project" />
-            <figcaption>Εικ. 5 — Εκστρατεία βαθμονόμησης Purdue XENONnT</figcaption>
+            <img src="/assets/img/0_003recovery.jpg" alt="Ανάκτηση προφίλ αμαύρωσης χείλους" loading="lazy" />
+            <figcaption>Εικ. 5 — Ανακτημένο προφίλ αμαύρωσης χείλους από διέλευση καυστικής πτυχής</figcaption>
+          </figure>
+        </article>
+
+        <article class="project flip reveal" data-topics="ml">
+          <div class="project-body">
+            <p class="project-num">Έργο 06</p>
+            <h3>Διάκριση Σήματος / Θορύβου για το XENONnT</h3>
+            <p class="project-meta">Πανεπιστήμιο Purdue · Άνοιξη 2024 · με τον Δρ. Husheng Guan</p>
+            <p>
+              Μαζί με τον συμφοιτητή μου Divij Agarwal και την ομάδα XENONnT του Purdue, ανέπτυξα έναν ταξινομητή μηχανικής μάθησης που διαχωρίζει το σήμα από τον θόρυβο υποβάθρου. Εκπαιδεύτηκε σε δεδομένα από πηγή νετρονίων υττρίου–βηρυλλίου στα 152 keV, που χρησιμεύει ως πηγή βαθμονόμησης για τις πυρηνικές ανακρούσεις WIMP.
+            </p>
+            <a class="project-extra" href="/assets/PurduePoster%20(1).pdf">Αφίσα ερευνητικού συνεδρίου</a>
+          </div>
+          <figure>
+            <img src="/assets/img/purduexenon.JPG" alt="Το έργο XENONnT στο Purdue" loading="lazy" />
+            <figcaption>Εικ. 6 — Εκστρατεία βαθμονόμησης XENONnT στο Purdue</figcaption>
           </figure>
         </article>
       </div>
@@ -861,24 +334,24 @@
         <header class="sec-head reveal">
           <p class="sec-num">§ 03</p>
           <h2 class="sec-title">Δημοσιεύσεις</h2>
-          <p class="sec-sub">Επιλεγμένες δημοσιεύσεις &amp; preprints</p>
+          <p class="sec-sub">Εργασίες με κρίση</p>
         </header>
 
         <ol class="pubs reveal">
-          <li id="pub-void" class="pub-item">
+          <li id="pub-fq" class="pub-item">
             <span class="pub-num">I.</span>
             <div class="pub-body">
-              <h4><a href="https://academic.oup.com/mnras/article/540/1/545/8129689">Testing the local void hypothesis using baryon acoustic oscillation measurements over the last 20 yr</a></h4>
-              <p class="pub-meta">Monthly Notices of the Royal Astronomical Society · Με κρίση</p>
+              <h3><a href="https://doi.org/10.3390/galaxies14020019">Comparing measures of the Hubble and BAO tensions in ΛCDM and possible solutions in <em>f(Q)</em> gravity</a></h3>
+              <p class="pub-meta">Galaxies · Με κρίση · <a href="https://arxiv.org/abs/2510.20964">arXiv:2510.20964</a></p>
             </div>
-            <span class="pub-year">2025</span>
+            <span class="pub-year">2026</span>
           </li>
 
-          <li id="pub-fq" class="pub-item">
+          <li id="pub-void" class="pub-item">
             <span class="pub-num">II.</span>
             <div class="pub-body">
-              <h4><a href="https://arxiv.org/abs/2510.20964">Background solutions to the Hubble tension in <em>f(Q)</em> gravity and consistency with BAO measurements</a></h4>
-              <p class="pub-meta">arXiv · Υποβλήθηκε</p>
+              <h3><a href="https://academic.oup.com/mnras/article/540/1/545/8129689">Testing the local void hypothesis using baryon acoustic oscillation measurements over the last 20 yr</a></h3>
+              <p class="pub-meta">Monthly Notices of the Royal Astronomical Society · Με κρίση</p>
             </div>
             <span class="pub-year">2025</span>
           </li>
@@ -886,7 +359,7 @@
           <li id="pub-cosmoverse" class="pub-item">
             <span class="pub-num">III.</span>
             <div class="pub-body">
-              <h4><a href="https://www.sciencedirect.com/science/article/pii/S221268642500158X?via%3Dihub">The CosmoVerse White Paper: Addressing observational tensions in cosmology with systematics and fundamental physics</a></h4>
+              <h3><a href="https://www.sciencedirect.com/science/article/pii/S221268642500158X?via%3Dihub">The CosmoVerse White Paper: Addressing observational tensions in cosmology with systematics and fundamental physics</a></h3>
               <p class="pub-meta">Physics of the Dark Universe · Με κρίση</p>
             </div>
             <span class="pub-year">2025</span>
@@ -895,7 +368,7 @@
 
         <div class="pub-external reveal">
           <a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Kalaitzidis%2C%20Vasileios%22&sort=date%20desc%2C%20bibcode%20desc&p_=0">ADS →</a>
-          <a href="https://scholar.google.com/citations?user=RSSPS70AAAAJ&hl=en">Google Scholar →</a>
+          <a href="https://scholar.google.com/citations?user=RSSPS70AAAAJ&hl=el">Google Scholar →</a>
         </div>
       </div>
     </section>
@@ -911,14 +384,14 @@
 
         <div class="contact-grid reveal">
           <div class="contact-card">
-            <p class="contact-label">Διεύθυνση</p>
-            <address>No. 1 Lisuo Road<br />Pudong New Area<br />Shanghai 201210, China</address>
+            <p class="contact-label">Γραφείο</p>
+            <address>Leiden Observatory<br />Gorlaeus Building, Room BW.4.22<br />Einsteinweg 55, 2333 CC Leiden<br />Ολλανδία</address>
           </div>
           <div class="contact-card">
             <p class="contact-label">Email</p>
             <p>
-              <a href="mailto:vasileioskalaitzidis02@gmail.com">vasileioskalaitzidis02@gmail.com</a><br />
-              <a href="mailto:vkalaitzidis@sjtu.edu.cn">vkalaitzidis@sjtu.edu.cn</a>
+              <a href="mailto:kalaitzidis@strw.leidenuniv.nl">kalaitzidis@strw.leidenuniv.nl</a><br />
+              <a href="mailto:vasileioskalaitzidis02@gmail.com">vasileioskalaitzidis02@gmail.com</a>
             </p>
           </div>
         </div>
@@ -927,94 +400,12 @@
 
     <footer>
       <div class="wrap foot">
-        <span>© <span id="year"></span> Vasileios Kalaitzidis</span>
-        <span>Παρίσι · Σαγκάη</span>
+        <span>© <span id="year"></span> Βασίλειος Καλαϊτζίδης</span>
+        <span>Λέιντεν · Αθήνα</span>
       </div>
     </footer>
   </main>
 
-  <script>
-    /* Scroll progress + nav shade + hero parallax */
-    const progress = document.getElementById("progress");
-    const nav = document.getElementById("nav");
-    const heroBg = document.getElementById("heroBg");
-    let ticking = false;
-    function onScroll(){
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(() => {
-        const y = window.scrollY || 0;
-        const h = document.documentElement.scrollHeight - window.innerHeight;
-        progress.style.width = Math.min(100, (y / Math.max(1, h)) * 100) + "%";
-        nav.classList.toggle("scrolled", y > 20);
-        if (heroBg) heroBg.style.transform = `translate3d(0, ${y * 0.15}px, 0) scale(1.04)`;
-        ticking = false;
-      });
-    }
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-
-    /* Reveal on scroll */
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!prefersReduced && "IntersectionObserver" in window){
-      const io = new IntersectionObserver((entries) => {
-        for (const e of entries){
-          if (e.isIntersecting){
-            e.target.classList.add("is-visible");
-            io.unobserve(e.target);
-          }
-        }
-      }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-      document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-    } else {
-      document.querySelectorAll(".reveal").forEach(el => el.classList.add("is-visible"));
-    }
-
-    /* Publication hash highlight */
-    function highlightPublicationFromHash(){
-      document.querySelectorAll(".pub-item.is-highlighted")
-        .forEach(el => el.classList.remove("is-highlighted"));
-      const id = window.location.hash?.slice(1);
-      if (!id) return;
-      const target = document.getElementById(id);
-      if (!target) return;
-      target.classList.add("is-highlighted");
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-      window.clearTimeout(window.__pubT);
-      window.__pubT = window.setTimeout(() => target.classList.remove("is-highlighted"), 3500);
-    }
-    window.addEventListener("hashchange", highlightPublicationFromHash);
-    window.addEventListener("DOMContentLoaded", highlightPublicationFromHash);
-    document.addEventListener("click", (e) => {
-      const a = e.target.closest('a[href^="#"]');
-      if (!a) return;
-      if (a.getAttribute("href") === window.location.hash){
-        e.preventDefault();
-        highlightPublicationFromHash();
-      }
-    });
-
-    /* Mobile menu */
-    const menuBtn = document.getElementById("menuBtn");
-    const navLinks = document.getElementById("navLinks");
-    menuBtn?.addEventListener("click", () => {
-      const open = navLinks.classList.toggle("open");
-      menuBtn.setAttribute("aria-expanded", String(open));
-    });
-    navLinks?.addEventListener("click", (e) => {
-      if (e.target.tagName === "A") navLinks.classList.remove("open");
-    });
-
-    /* Language dropdown */
-    const langSelect = document.getElementById("langSelect");
-    (function(){
-      const path = window.location.pathname || "/";
-      langSelect.value = path.startsWith("/el/") ? "/el/"
-                       : path.startsWith("/zh/") ? "/zh/" : "/";
-    })();
-    langSelect.addEventListener("change", () => { window.location.href = langSelect.value; });
-
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <script src="/assets/js/site.js" defer></script>
 </body>
 </html>
