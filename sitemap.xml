@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://vasileioskalaitzidis.github.io/</loc>
-  </url>
-  <url>
-    <loc>https://vasileioskalaitzidis.github.io/el/</loc>
-  </url>
-  <url>
-    <loc>https://vasileioskalaitzidis.github.io/zh/</loc>
-  </url>
+  <url><loc>https://www.vasileioskalaitzidis.com/</loc></url>
+  <url><loc>https://www.vasileioskalaitzidis.com/el/</loc></url>
+  <url><loc>https://www.vasileioskalaitzidis.com/zh/</loc></url>
+  <url><loc>https://www.vasileioskalaitzidis.com/photography/</loc></url>
 </urlset>
-

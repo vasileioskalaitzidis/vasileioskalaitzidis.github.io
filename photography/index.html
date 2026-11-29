@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
   <title>Vasileios Kalaitzidis — Photographs</title>
+  <link rel="canonical" href="https://www.vasileioskalaitzidis.com/photography/" />
   <meta name="description" content="Photographs by Vasileios Kalaitzidis." />
   <meta name="theme-color" content="#000000" />
 
@@ -565,27 +566,27 @@
   </div>
 
   <div class="chrome">
-    <div class="top">
-      <a class="brand" href="#">
+    <header class="top">
+      <div class="brand">
         <span id="brandName">Vasileios Kalaitzidis</span>
         <span class="brand-sub">
-          Photographs
+          <span data-i18n="photos">Photographs</span>
           &nbsp;·&nbsp;
-          <a href="https://vasileioskalaitzidis.github.io/" id="brandBack">Index</a>
+          <a href="/" id="brandBack" data-i18n="back">Index</a>
         </span>
-      </a>
+      </div>
 
       <div class="top-right">
-        <div class="mode-toggle" role="tablist" aria-label="View mode">
-          <button id="modeGrid" class="active" aria-pressed="true">Grid</button>
+        <div class="mode-toggle" role="group" aria-label="View mode" data-i18n-label="viewMode">
+          <button id="modeGrid" class="active" aria-pressed="true" data-i18n="grid">Grid</button>
           <span class="sep">/</span>
-          <button id="modeSingle" aria-pressed="false">Single</button>
+          <button id="modeSingle" aria-pressed="false" data-i18n="single">Single</button>
         </div>
-        <button class="info-btn" id="infoBtn" aria-controls="drawer">Info</button>
+        <button class="info-btn" id="infoBtn" aria-controls="drawer" data-i18n="info">Info</button>
       </div>
-    </div>
+    </header>
 
-    <div class="bottom">
+    <footer class="bottom">
       <div class="counter">
         <span class="cur" id="counterCur">00</span>
         <span class="slash">—</span>
@@ -596,7 +597,7 @@
         <span class="meta" id="capMeta"></span>
         <span class="note" id="capNote"></span>
       </div>
-    </div>
+    </footer>
   </div>
 
   <main class="view" id="grid" aria-label="Grid view">
@@ -612,18 +613,18 @@
 
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
   <aside class="drawer" id="drawer" aria-hidden="true">
-    <button class="drawer-close" id="drawerClose">Close ×</button>
+    <button class="drawer-close" id="drawerClose" data-i18n="close">Close ×</button>
     <h2 id="drawerHeading">Photographs</h2>
-    <p id="drawerBio">
+    <p id="drawerBio" data-i18n="bio">
       Photographs made between travels and fieldwork.
     </p>
-    <p class="label">Navigate</p>
-    <p>
+    <p class="label" data-i18n="navigate">Navigate</p>
+    <p data-i18n-html="help">
       Arrow keys <span style="color:var(--mute)">← →</span> · Swipe
       · Hover the edges · <span style="color:var(--mute)">G</span> grid ·
       <span style="color:var(--mute)">S</span> single
     </p>
-    <p class="label">Contact</p>
+    <p class="label" data-i18n="contact">Contact</p>
     <p>
       <a href="mailto:vasileioskalaitzidis02@gmail.com">vasileioskalaitzidis02@gmail.com</a>
     </p>
@@ -645,6 +646,41 @@
     const $ = (sel) => document.querySelector(sel);
     const $$ = (sel) => Array.from(document.querySelectorAll(sel));
 
+    /* ---------- Language: ?lang=el|zh, else the language last used on the main site ---------- */
+    const I18N = {
+      en: { photos: "Photographs", back: "Index", grid: "Grid", single: "Single", info: "Info", close: "Close ×",
+            bio: "Photographs made between travels and fieldwork.", navigate: "Navigate", contact: "Contact",
+            viewMode: "View mode", untitled: "Untitled", untitledCol: L.untitledCol, all: "All Photographs",
+            works: (n) => n + " works", prev: "Previous photograph", next: "Next photograph",
+            help: 'Arrow keys <span style="color:var(--mute)">← →</span> · Swipe · Hover the edges · <span style="color:var(--mute)">G</span> grid · <span style="color:var(--mute)">S</span> single',
+            loadErr: "Could not load the photographs." },
+      el: { photos: "Φωτογραφίες", back: "Αρχική", grid: "Πλέγμα", single: "Μία", info: "Πληροφορίες", close: "Κλείσιμο ×",
+            bio: "Φωτογραφίες από ταξίδια και επιτόπια έρευνα.", navigate: "Πλοήγηση", contact: "Επικοινωνία",
+            viewMode: "Τρόπος προβολής", untitled: "Χωρίς τίτλο", untitledCol: "Συλλογή χωρίς τίτλο", all: "Όλες οι φωτογραφίες",
+            works: (n) => n + " έργα", prev: "Προηγούμενη φωτογραφία", next: "Επόμενη φωτογραφία",
+            help: 'Βελάκια <span style="color:var(--mute)">← →</span> · Σάρωση · Δείκτης στις άκρες · <span style="color:var(--mute)">G</span> πλέγμα · <span style="color:var(--mute)">S</span> μία',
+            loadErr: "Δεν ήταν δυνατή η φόρτωση των φωτογραφιών." },
+      zh: { photos: "摄影", back: "主页", grid: "网格", single: "单张", info: "简介", close: "关闭 ×",
+            bio: "旅途与野外工作间拍摄的照片。", navigate: "浏览", contact: "联系",
+            viewMode: "浏览模式", untitled: "无题", untitledCol: "未命名合集", all: "全部照片",
+            works: (n) => n + " 幅作品", prev: "上一张", next: "下一张",
+            help: '方向键 <span style="color:var(--mute)">← →</span> · 滑动 · 悬停在两侧边缘 · <span style="color:var(--mute)">G</span> 网格 · <span style="color:var(--mute)">S</span> 单张',
+            loadErr: "无法加载照片。" }
+    };
+    const LANG = (() => {
+      const q = new URL(location.href).searchParams.get("lang");
+      let stored = null; try { stored = localStorage.getItem("vk-lang"); } catch(_){}
+      return [q, stored].find(l => l && I18N[l]) || "en";
+    })();
+    const L = I18N[LANG];
+    document.documentElement.lang = LANG;
+    $$("[data-i18n]").forEach(el => { el.textContent = L[el.dataset.i18n]; });
+    $$("[data-i18n-html]").forEach(el => { el.innerHTML = L[el.dataset.i18nHtml]; });
+    $$("[data-i18n-label]").forEach(el => el.setAttribute("aria-label", L[el.dataset.i18nLabel]));
+    $("#hzLeft").setAttribute("aria-label", L.prev);
+    $("#hzRight").setAttribute("aria-label", L.next);
+    $("#brandBack").href = LANG === "en" ? "/" : "/" + LANG + "/";
+
     async function boot(){
       try{
         const res = await fetch(MANIFEST_URL, { cache: "no-cache" });
@@ -657,7 +693,7 @@
         if (!S.collections.length && Array.isArray(manifest.photos)) {
           S.collections = [{
             slug: "all",
-            title: "All Photographs",
+            title: L.all,
             description: "",
             photos: manifest.photos
           }];
@@ -674,13 +710,13 @@
         if (!S.photos.length) throw new Error("No photos in manifest.");
 
         if (manifest.photographer){
-          document.title = `${manifest.photographer} — Photographs`;
+          document.title = manifest.photographer + " — " + L.photos;
           $("#brandName").textContent = manifest.photographer;
         }
-        if (manifest.tagline){
+        if (manifest.tagline && LANG === "en"){
           $("#drawerHeading").textContent = manifest.tagline;
         }
-        if (manifest.bio){
+        if (manifest.bio && LANG === "en"){
           $("#drawerBio").textContent = manifest.bio;
         }
         if (manifest.indexUrl){
@@ -718,7 +754,7 @@
       const boot = $("#boot");
       boot.innerHTML = `
         <div class="boot-error">
-          Could not load <code>manifest.json</code><br/>
+          ${L.loadErr}<br/>
           <span style="color: var(--dim)">${String(err && err.message || err)}</span><br/><br/>
           <span style="font-size:9px;">Check that <code>MANIFEST_URL</code> is set and the R2 object is publicly readable.</span>
         </div>`;
@@ -754,7 +790,7 @@
 
         const meta = document.createElement("div");
         meta.className = "collection-meta";
-        meta.textContent = `${(collection.photos || []).length} works`;
+        meta.textContent = L.works((collection.photos || []).length);
 
         head.append(left, meta);
         section.appendChild(head);
@@ -783,7 +819,7 @@
 
           const t = document.createElement("span");
           t.className = "t";
-          t.textContent = p.title || "Untitled";
+          t.textContent = p.title || L.untitled;
 
           const m = document.createElement("span");
           m.className = "m";
@@ -858,7 +894,7 @@
 
       $("#counterCur").textContent = String(idx + 1).padStart(2, "0");
       const p = S.photos[idx];
-      $("#capTitle").textContent = p.title || "Untitled";
+      $("#capTitle").textContent = p.title || L.untitled;
       $("#capMeta").textContent = [p.collectionTitle, p.location, p.year].filter(Boolean).join(" · ");
       $("#capNote").textContent = p.note || "";
 
